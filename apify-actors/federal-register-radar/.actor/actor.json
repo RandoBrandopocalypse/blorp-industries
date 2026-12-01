@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "federal-register-radar",
+  "title": "Federal Register Radar: Daily Rules, Proposed Rules, and Notices",
+  "description": "Track new U.S. Federal Register rules, proposed rules, notices, and presidential documents from the official public API. Filter by keyword, agency, document type, lookback window, and significant rulemakings. Includes title, agencies, abstract, citation, and PDF/HTML links. Official public API, no key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

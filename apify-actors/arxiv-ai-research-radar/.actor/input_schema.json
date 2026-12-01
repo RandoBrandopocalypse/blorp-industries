@@ -1,0 +1,121 @@
+{
+  "title": "arXiv AI Research Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "categories": {
+      "title": "Categories",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "cs.AI",
+          "cs.LG",
+          "cs.CL",
+          "cs.CV",
+          "cs.NE",
+          "cs.IR",
+          "cs.RO",
+          "cs.CR",
+          "cs.SE",
+          "cs.DC",
+          "stat.ML",
+          "eess.AS"
+        ],
+        "enumTitles": [
+          "cs.AI \u2014 Artificial Intelligence",
+          "cs.LG \u2014 Machine Learning",
+          "cs.CL \u2014 Computation and Language",
+          "cs.CV \u2014 Computer Vision",
+          "cs.NE \u2014 Neural and Evolutionary Computing",
+          "cs.IR \u2014 Information Retrieval",
+          "cs.RO \u2014 Robotics",
+          "cs.CR \u2014 Cryptography and Security",
+          "cs.SE \u2014 Software Engineering",
+          "cs.DC \u2014 Distributed, Parallel, and Cluster Computing",
+          "stat.ML \u2014 Machine Learning (statistics)",
+          "eess.AS \u2014 Audio and Speech Processing"
+        ]
+      },
+      "description": "Official arXiv category codes, combined with OR. Defaults to cs.AI, cs.LG, and cs.CL if you leave this empty.",
+      "default": [
+        "cs.AI",
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official API as all:keyword and ANDed with the category clause. Leave empty for the latest papers in the selected categories.",
+      "default": ""
+    },
+    "sortBy": {
+      "title": "Sort",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "submittedDate",
+        "lastUpdatedDate",
+        "relevance"
+      ],
+      "enumTitles": [
+        "Newest submitted first (default)",
+        "Recently updated first",
+        "Relevance"
+      ],
+      "description": "Passed to the official API as sortBy, with sortOrder=descending.",
+      "default": "submittedDate"
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps how many papers are returned (and charged) per run."
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 10000,
+      "description": "AbortController timeout for each official arXiv HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 120000,
+      "default": 20000,
+      "description": "Hard cap for the whole search so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

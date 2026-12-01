@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "openfda-safety-radar",
+  "title": "openFDA Safety Radar \u2014 Food, Drug & Device Recalls and Enforcement",
+  "description": "FDA food, drug, and device recall and enforcement records from the official openFDA API. Filter by category, keyword, classification, state, and status. Each record includes recall number, firm, product, reason, distribution, location, and dates. No API key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

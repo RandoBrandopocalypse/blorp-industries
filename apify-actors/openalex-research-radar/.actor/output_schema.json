@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "OpenAlex Research Radar output",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Works or funders",
+      "description": "One item per work or funder, with title/name, DOI or OpenAlex id, year, citations, authors or country, funders, and official links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, filters, sort, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

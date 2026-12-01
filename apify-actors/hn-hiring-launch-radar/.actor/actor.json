@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "hn-hiring-launch-radar",
+  "title": "HN Hiring & Show HN Lead Radar: Who Is Hiring Jobs and New Launches",
+  "description": "Structured leads from official Hacker News APIs: the latest \"Ask HN: Who is hiring?\" thread (company, role, remote, locations, apply links) plus new Show HN launches (title, points, product URL). Contact emails off by default. No key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

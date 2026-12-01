@@ -1,0 +1,162 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "opportunityId": {
+        "description": "opportunityId (string), as returned by the official source. Example: \"364307\""
+      },
+      "opportunityNumber": {
+        "description": "opportunityNumber (string), as returned by the official source. Example: \"DOS-MANAMA-PD-2027-001\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"U.S. Mission to the Kingdom of Bahrain Annual Program State\u2026"
+      },
+      "agency": {
+        "description": "agency (string), as returned by the official source. Example: \"U.S. Mission to Bahrain\""
+      },
+      "agencyCode": {
+        "description": "agencyCode (string), as returned by the official source. Example: \"DOS-BAH\""
+      },
+      "status": {
+        "description": "status (string), as returned by the official source. Example: \"posted\""
+      },
+      "openDate": {
+        "description": "openDate (string), as returned by the official source. Example: \"2026-11-25\""
+      },
+      "closeDate": {
+        "description": "closeDate (string), as returned by the official source. Example: \"2027-08-15\""
+      },
+      "fundingCategories": {
+        "description": "fundingCategories (array), as returned by the official source. Example: [\"O\"]"
+      },
+      "fundingCategory": {
+        "description": "fundingCategory (string), as returned by the official source. Example: \"Other (see text field entitled \\\"Explanation of Other Categ\u2026"
+      },
+      "opportunityUrl": {
+        "description": "opportunityUrl (string), as returned by the official source. Example: \"https://www.grants.gov/search-results-detail/364307\""
+      },
+      "docType": {
+        "description": "docType (string), as returned by the official source. Example: \"synopsis\""
+      },
+      "cfdaList": {
+        "description": "cfdaList (array), as returned by the official source. Example: [\"19.040\", \"19.022\"]"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"grants.gov\""
+      },
+      "awardCeiling": {
+        "description": "awardCeiling (number), as returned by the official source. Example: 80000"
+      },
+      "awardFloor": {
+        "description": "awardFloor (number), as returned by the official source. Example: 5000"
+      },
+      "costSharing": {
+        "description": "costSharing (boolean), as returned by the official source. Example: false"
+      },
+      "opportunityCategory": {
+        "description": "opportunityCategory (string), as returned by the official source. Example: \"Discretionary\""
+      },
+      "agencyContactEmail": {
+        "description": "agencyContactEmail (string), as returned by the official source. Example: \"[email]\""
+      },
+      "fundingDescUrl": {
+        "description": "fundingDescUrl (string), as returned by the official source. Example: \"\""
+      },
+      "archiveDate": {
+        "description": "archiveDate (string), as returned by the official source. Example: \"2027-09-14\""
+      },
+      "summary": {
+        "description": "summary (string), as returned by the official source. Example: \"The Public Affairs Section (PAS) of the U.S. Embassy in Man\u2026"
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Grant opportunities",
+      "transformation": {
+        "fields": [
+          "opportunityNumber",
+          "title",
+          "agency",
+          "agencyCode",
+          "status",
+          "openDate",
+          "closeDate",
+          "fundingCategory",
+          "awardCeiling",
+          "awardFloor",
+          "opportunityUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "opportunityUrl": {
+            "label": "Grants.gov",
+            "format": "link"
+          },
+          "openDate": {
+            "format": "date"
+          },
+          "closeDate": {
+            "format": "date"
+          },
+          "awardCeiling": {
+            "format": "number"
+          },
+          "awardFloor": {
+            "format": "number"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "opportunityId",
+          "opportunityNumber",
+          "title",
+          "agency",
+          "agencyCode",
+          "status",
+          "openDate",
+          "closeDate",
+          "fundingCategories",
+          "fundingCategory",
+          "opportunityUrl",
+          "docType",
+          "cfdaList",
+          "source",
+          "awardCeiling",
+          "awardFloor",
+          "costSharing",
+          "opportunityCategory",
+          "agencyContactEmail",
+          "fundingDescUrl",
+          "archiveDate",
+          "summary",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

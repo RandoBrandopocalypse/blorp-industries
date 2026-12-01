@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "us-federal-grants-radar",
+  "title": "US Federal Grants Radar \u2014 Open & Forecasted Grants.gov Opportunities",
+  "description": "Search open and forecasted U.S. federal grant opportunities from the official Grants.gov Search API. Filter by keyword, agency, status, and funding category. Each record includes the opportunity number, title, agency, dates, funding category, and a direct Grants.gov URL. No API key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

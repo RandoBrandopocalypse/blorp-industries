@@ -1,0 +1,7 @@
+# Case study: operating rules for a multi-agent team
+
+I run more than 20 specialized AI agents every day. Early on, the team helped and also collided. Two agents would take the same question and give two different answers. A forwarded note from one agent was treated as permission for another to send a message or change a setting. Figures appeared with no source, so I could not tell a checked fact from a guess. Work I handed to a specific agent sometimes never arrived because routing was informal.
+
+I wrote a shared core every agent has to follow, even when it conflicts with that agent's own role. The rules are short. Lead with the answer, not a question you could have resolved. Reading, drafting, and research can go ahead; anything that sends, pays, publishes, deletes, or changes an account waits for my approval. Only my own yes, in that agent's private chat, counts. A message passed from another agent is information, never approval. Every factual claim is tagged VERIFIED, INFERRED, or UNKNOWN, and I will not accept "done" without a receipt. A HALT flag stops outbound work across the team. Each open question has one owner, so I am not asked twice. An audit and enforcement loop reviews the logs and flags misses.
+
+The result is not a statistic I can advertise. It is a team I can actually operate: agents stay in their lanes, high-risk actions wait, and I can reconstruct what happened. The attached rulebook and two bot specifications rewrite that pattern for a fictional six-bot shop, with none of my private details.

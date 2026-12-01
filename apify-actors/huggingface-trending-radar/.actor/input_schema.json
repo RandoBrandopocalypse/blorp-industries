@@ -1,0 +1,107 @@
+{
+  "title": "Hugging Face Trending Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "resourceType": {
+      "title": "Resource type",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "models",
+        "datasets",
+        "spaces",
+        "all"
+      ],
+      "enumTitles": [
+        "Models (default)",
+        "Datasets",
+        "Spaces",
+        "All (models, datasets, and Spaces)"
+      ],
+      "description": "Which official Hub endpoint(s) to query. \"all\" fetches the three in parallel and merges by the selected sort.",
+      "default": "models"
+    },
+    "search": {
+      "title": "Search",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official Hub API as search (e.g. bert, llama, whisper). Leave empty for the current top list.",
+      "default": ""
+    },
+    "pipelineTag": {
+      "title": "Pipeline tag",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Official pipeline_tag filter, mainly for models (e.g. text-generation, text-to-image, sentence-similarity). Leave empty for all tags.",
+      "default": ""
+    },
+    "sortBy": {
+      "title": "Sort",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "trending",
+        "downloads",
+        "likes",
+        "lastModified"
+      ],
+      "enumTitles": [
+        "Trending score (default)",
+        "Downloads",
+        "Likes",
+        "Last modified"
+      ],
+      "description": "Passed to the official API as sort=trendingScore, downloads, likes, or lastModified.",
+      "default": "trending"
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps how many Hub items are returned (and charged) per run."
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 10000,
+      "description": "AbortController timeout for each official Hub HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 120000,
+      "default": 20000,
+      "description": "Hard cap for the whole search so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "arxiv-ai-research-radar",
+  "version": "1.1.0",
+  "description": "New and updated AI and machine learning papers from the official arXiv Atom API. No API key.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/unit.test.js",
+    "smoke": "node test/run-live.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.8.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

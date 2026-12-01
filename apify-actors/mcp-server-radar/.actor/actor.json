@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "mcp-server-radar",
+  "title": "MCP Server Radar: Search & Track New MCP Servers (Official Registry)",
+  "description": "New and matching MCP servers from the official Model Context Protocol registry. Search and filter by transport, category, publisher or date, with only-new alerts to Slack, Discord or email. Official public API, no key.",
+  "version": "1.2",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

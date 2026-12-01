@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "llm-pricing-models-radar",
+  "title": "LLM Pricing & Models Radar: Live OpenRouter Prices, Context, and Capabilities",
+  "description": "Live LLM prices, context windows, and capabilities from the official OpenRouter models API. Filter by provider, keyword, context length, max input/output USD per 1M tokens, and modality (text, image, audio, tools). Free models included. Official public API, no key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

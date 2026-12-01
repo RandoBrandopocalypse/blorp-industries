@@ -1,0 +1,158 @@
+{
+  "title": "Clinical Trials Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "condition": {
+      "title": "Condition",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official API as query.cond (e.g. diabetes, breast cancer). Leave empty for all conditions.",
+      "default": ""
+    },
+    "intervention": {
+      "title": "Intervention",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official API as query.intr (e.g. pembrolizumab, metformin). Leave empty for all interventions.",
+      "default": ""
+    },
+    "sponsor": {
+      "title": "Sponsor",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official API as query.spons (e.g. Pfizer, National Cancer Institute). Leave empty for all sponsors.",
+      "default": ""
+    },
+    "status": {
+      "title": "Study status",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "RECRUITING",
+          "NOT_YET_RECRUITING",
+          "ENROLLING_BY_INVITATION",
+          "ACTIVE_NOT_RECRUITING",
+          "COMPLETED",
+          "SUSPENDED",
+          "TERMINATED",
+          "WITHDRAWN"
+        ],
+        "enumTitles": [
+          "Recruiting (default)",
+          "Not yet recruiting",
+          "Enrolling by invitation",
+          "Active, not recruiting",
+          "Completed",
+          "Suspended",
+          "Terminated",
+          "Withdrawn"
+        ]
+      },
+      "description": "Official overallStatus values. Defaults to RECRUITING if you leave this empty.",
+      "default": [
+        "RECRUITING"
+      ]
+    },
+    "phase": {
+      "title": "Phase",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "EARLY_PHASE1",
+          "PHASE1",
+          "PHASE2",
+          "PHASE3",
+          "PHASE4"
+        ],
+        "enumTitles": [
+          "Early Phase 1",
+          "Phase 1",
+          "Phase 2",
+          "Phase 3",
+          "Phase 4"
+        ]
+      },
+      "description": "Keep studies in ANY of these phases. Leave empty for all phases (including observational studies with no phase).",
+      "default": []
+    },
+    "country": {
+      "title": "Country",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Location country (e.g. United States, US, United Kingdom, Germany). Leave empty for all countries.",
+      "default": ""
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps how many studies are returned (and charged) per run."
+    },
+    "sort": {
+      "title": "Sort",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "LastUpdatePostDate:desc",
+        "StudyFirstPostDate:desc",
+        "EnrollmentCount:desc",
+        ""
+      ],
+      "enumTitles": [
+        "Recently updated first",
+        "Newest first posted first",
+        "Largest enrollment first",
+        "ClinicalTrials.gov default order"
+      ],
+      "description": "Passed to the official API as sort.",
+      "default": "LastUpdatePostDate:desc"
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 10000,
+      "description": "AbortController timeout for each official ClinicalTrials.gov HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 120000,
+      "default": 20000,
+      "description": "Hard cap for the whole search so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,817 @@
+[
+  {
+    "recordId": "8dff367b9deb5b667274",
+    "entity": "works",
+    "id": "W2883057125",
+    "title": "Kwestionariusz Zaangażowania w Diałania Znaczące (KZDZ) B. Goldberg, E. S. Brintnell i J. Goldberga. Adaptacja Polska",
+    "name": "Kwestionariusz Zaangażowania w Diałania Znaczące (KZDZ) B. Goldberg, E. S. Brintnell i J. Goldberga. Adaptacja Polska",
+    "doi": "10.18290/rpsych.2017.20.4-6pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-6pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 2,
+    "type": "article",
+    "authors": [
+      "Agnieszka Bożek",
+      "Aleksandra Tokarz"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "http://doi.org/10.18290/rpsych.2017.20.4-6pl",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883057125",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.640Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "2a7671f568adf9909db7",
+    "entity": "works",
+    "id": "W2883186907",
+    "title": "Metapoznanie nasila depresję poprzez cechę lęku: badania w populacji osób zdrowych psychicznie",
+    "name": "Metapoznanie nasila depresję poprzez cechę lęku: badania w populacji osób zdrowych psychicznie",
+    "doi": "10.18290/rpsych.2017.20.4-2pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-2pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 0,
+    "type": "article",
+    "authors": [
+      "Ewelina Cichoń",
+      "Radosław Kryciński",
+      "Marcin Florkowski",
+      "Remigiusz Szczepanowski"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "http://doi.org/10.18290/rpsych.2017.20.4-2pl",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883186907",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.645Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "84aeead8cd2870b10a66",
+    "entity": "works",
+    "id": "W2883612394",
+    "title": "The Polish adaptation of the engagement in meaningful activities survey (EMAS)",
+    "name": "The Polish adaptation of the engagement in meaningful activities survey (EMAS)",
+    "doi": "10.18290/rpsych.2017.20.4-6en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-6en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 11,
+    "type": "article",
+    "authors": [
+      "Agnieszka Bożek",
+      "Aleksandra Tokarz"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://ojs.tnkul.pl/index.php/rpsych/article/download/711/721",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883612394",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.646Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "95340592b82a367e93ab",
+    "entity": "works",
+    "id": "W2883728054",
+    "title": "The results of the preliminary validation of the Polish version of the Multiple Stimulus Types Ambiguity Tolerance Scale",
+    "name": "The results of the preliminary validation of the Polish version of the Multiple Stimulus Types Ambiguity Tolerance Scale",
+    "doi": "10.18290/rpsych.2017.20.4-5en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-5en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 4,
+    "type": "article",
+    "authors": [
+      "Bogusława Lachowska",
+      "Karolina Ludwikowska-Świeboda"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.18290/rpsych.2017.20.4-5en",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883728054",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.647Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "0e9238e2eee1a78ae78a",
+    "entity": "works",
+    "id": "W2883820093",
+    "title": "Polish adaptation of Carol Ryff’s Psychological Well-Being Scales",
+    "name": "Polish adaptation of Carol Ryff’s Psychological Well-Being Scales",
+    "doi": "10.18290/rpsych.2017.20.4-4en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-4en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 23,
+    "type": "article",
+    "authors": [
+      "Dominika Karaś",
+      "Jan Cieciuch"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.18290/rpsych.2017.20.4-4en",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883820093",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.648Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "916ee70cc93a8dbc355e",
+    "entity": "works",
+    "id": "W2883832002",
+    "title": "Grandparental social support and communication with peers as predictores of resilience in adolescents from single-mother families",
+    "name": "Grandparental social support and communication with peers as predictores of resilience in adolescents from single-mother families",
+    "doi": "10.18290/rpsych.2017.20.4-3en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-3en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 3,
+    "type": "article",
+    "authors": [
+      "Elżbieta Wiesława Napora"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://ojs.tnkul.pl/index.php/rpsych/article/download/705/715",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883832002",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.649Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "5a5c6227f4ac30e647da",
+    "entity": "works",
+    "id": "W2883837113",
+    "title": "Rekursja jako wspólna podstawa procesów umysłowych, komunikacyjnych i językowych",
+    "name": "Rekursja jako wspólna podstawa procesów umysłowych, komunikacyjnych i językowych",
+    "doi": "10.18290/rpsych.2017.20.4-1pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-1pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 0,
+    "type": "article",
+    "authors": [
+      "Anna Filip",
+      "Arkadiusz Białek",
+      "Marta Białecka‐Pikul"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://ojs.tnkul.pl/index.php/rpsych/article/download/700/710",
+    "funders": [
+      "Maryland Department of Natural Resources"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320316114"
+    ],
+    "grants": [
+      "Maryland Department of Natural Resources"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883837113",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.649Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "c39cf0d2e36d88b65a6f",
+    "entity": "works",
+    "id": "W2883905625",
+    "title": "Metacognition increases the severity of depression through trait anxiety in a nonclinical population",
+    "name": "Metacognition increases the severity of depression through trait anxiety in a nonclinical population",
+    "doi": "10.18290/rpsych.2017.20.4-2en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-2en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 2,
+    "type": "article",
+    "authors": [
+      "Ewelina Cichoń",
+      "Radosław Kryciński",
+      "Marcin Florkowski",
+      "Remigiusz Szczepanowski"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.18290/rpsych.2017.20.4-2en",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2883905625",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.650Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "89653ac0b6474ba39279",
+    "entity": "works",
+    "id": "W2884019784",
+    "title": "Wsparcie społeczne dziadków i komunikowanie się z rówieśnikami jako predyktory prężności u adolescentów z rodzin samotnych matek",
+    "name": "Wsparcie społeczne dziadków i komunikowanie się z rówieśnikami jako predyktory prężności u adolescentów z rodzin samotnych matek",
+    "doi": "10.18290/rpsych.2017.20.4-3pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-3pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 3,
+    "type": "article",
+    "authors": [
+      "Elżbieta Wiesława Napora"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "http://doi.org/10.18290/rpsych.2017.20.4-3pl",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2884019784",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.650Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "cb63935fb6485c08578a",
+    "entity": "works",
+    "id": "W2884761504",
+    "title": "Recursion as a common groung of mental, communicative, and linguistic processes",
+    "name": "Recursion as a common groung of mental, communicative, and linguistic processes",
+    "doi": "10.18290/rpsych.2017.20.4-1en",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-1en",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 1,
+    "type": "article",
+    "authors": [
+      "Anna Filip",
+      "Arkadiusz Białek",
+      "Marta Białecka‐Pikul"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "http://doi.org/10.18290/rpsych.2017.20.4-1en",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2884761504",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.651Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "18cccbccabf9ac99045e",
+    "entity": "works",
+    "id": "W2884789465",
+    "title": "Wyniki wstępnej walidacji polskiej wersji Skali Tolerancji Niejednoznaczności Wielorakich Typów Bodźców",
+    "name": "Wyniki wstępnej walidacji polskiej wersji Skali Tolerancji Niejednoznaczności Wielorakich Typów Bodźców",
+    "doi": "10.18290/rpsych.2017.20.4-5pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-5pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 1,
+    "type": "article",
+    "authors": [
+      "Bogusława Lachowska",
+      "Karolina Ludwikowska-Świeboda"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "http://doi.org/10.18290/rpsych.2017.20.4-5pl",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2884789465",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.651Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "b780d234f462a4f80d65",
+    "entity": "works",
+    "id": "W2942374723",
+    "title": "Polska adaptacja Kwestionariusza Dobrostanu (Psychological Well-Being Scales) Caroll Ryff",
+    "name": "Polska adaptacja Kwestionariusza Dobrostanu (Psychological Well-Being Scales) Caroll Ryff",
+    "doi": "10.18290/rpsych.2017.20.4-4pl",
+    "doiUrl": "https://doi.org/10.18290/rpsych.2017.20.4-4pl",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 60,
+    "type": "article",
+    "authors": [
+      "Dominika Karaś",
+      "Jan Cieciuch"
+    ],
+    "countries": [
+      "PL"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.18290/rpsych.2017.20.4-4pl",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W2942374723",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.652Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "a424ac88273a7be3a211",
+    "entity": "works",
+    "id": "W7214040991",
+    "title": "ASSESSMENT OF CAMP, ACTH, CORTISOL, AND MAGNESIUM IN MIGRAINE DURING ICTAL AND INTERICTAL PERIODS",
+    "name": "ASSESSMENT OF CAMP, ACTH, CORTISOL, AND MAGNESIUM IN MIGRAINE DURING ICTAL AND INTERICTAL PERIODS",
+    "doi": "10.48176/esmj.2026.298",
+    "doiUrl": "https://doi.org/10.48176/esmj.2026.298",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 0,
+    "type": "article",
+    "authors": [
+      "Canan Karadağ",
+      "Kaplan Muzaffer Ustdal"
+    ],
+    "countries": [
+      "TR"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.48176/esmj.2026.298",
+    "funders": [
+      "Erciyes Üniversitesi"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320321688"
+    ],
+    "grants": [
+      "Erciyes Üniversitesi"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7214040991",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.652Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "dd3cffd6b940f1bc4680",
+    "entity": "works",
+    "id": "W7224981174",
+    "title": "The Development of ABRAVE Model and Measure of Leadership",
+    "name": "The Development of ABRAVE Model and Measure of Leadership",
+    "doi": "10.60867/00000195",
+    "doiUrl": "https://doi.org/10.60867/00000195",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 0,
+    "type": "dissertation",
+    "authors": [
+      "James Serpesedes"
+    ],
+    "countries": [
+      "AU"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12184663210007891/13184663200007891",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7224981174",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.652Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "575efbcb48661cff3ba8",
+    "entity": "works",
+    "id": "W7225099560",
+    "title": "Direct CO2 Splitting Using Light Based Catalysis and an Oxygen Reservoir",
+    "name": "Direct CO2 Splitting Using Light Based Catalysis and an Oxygen Reservoir",
+    "doi": "10.5281/zenodo.23813958",
+    "doiUrl": "https://doi.org/10.5281/zenodo.23813958",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 1,
+    "type": "dataset",
+    "authors": [
+      "Shan Z. Deneen",
+      "Catherine J. Fabiano",
+      "Alexander Ahrens",
+      "Matheus Laureano Nunes Barbosa",
+      "Luke Kay",
+      "Andrés B. Sánchez‐Alvarado",
+      "Nolan Craft",
+      "Peter J. Nordlander",
+      "Naomi J. Halas"
+    ],
+    "countries": [
+      "US"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.5281/zenodo.23813958",
+    "funders": [
+      "U.S. Department of Defense",
+      "Welch Foundation",
+      "Air Force Office of Scientific Research"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320306078",
+      "https://openalex.org/F4320306196",
+      "https://openalex.org/F4320338279"
+    ],
+    "grants": [
+      "U.S. Department of Defense",
+      "Welch Foundation",
+      "Air Force Office of Scientific Research"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7225099560",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.653Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "61f914b5dbf7954b404a",
+    "entity": "works",
+    "id": "W7234352902",
+    "title": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
+    "name": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
+    "doi": "10.1515/9783112236635",
+    "doiUrl": "https://doi.org/10.1515/9783112236635",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-30",
+    "citedByCount": 0,
+    "type": "book",
+    "authors": [
+      "Jayne Svenungsson",
+      "Aaron James Goldman",
+      "David Dunér",
+      "Johannes Stripple"
+    ],
+    "countries": [
+      "US"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.1515/9783112236635",
+    "funders": [
+      "Knut och Alice Wallenbergs Stiftelse"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320322327"
+    ],
+    "grants": [
+      "Knut och Alice Wallenbergs Stiftelse"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7234352902",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.653Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d55c53e373630974c82a",
+    "entity": "works",
+    "id": "W7107962048",
+    "title": "Neuro-related tertiary lymphoid structures predict chemotherapy sensitivity in pancreatic cancer",
+    "name": "Neuro-related tertiary lymphoid structures predict chemotherapy sensitivity in pancreatic cancer",
+    "doi": "10.5281/zenodo.17760848",
+    "doiUrl": "https://doi.org/10.5281/zenodo.17760848",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-29",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Cai, Shuqi"
+    ],
+    "countries": [],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.5281/zenodo.17760848",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7107962048",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.653Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d49eda422e79280f8325",
+    "entity": "works",
+    "id": "W7203501261",
+    "title": "Replication data and code for \"Stress, Spillovers, and Systemic Fragility in Dual Banking Systems: A Bayesian Spatial Contagion Analysis across Emerging Markets\"",
+    "name": "Replication data and code for \"Stress, Spillovers, and Systemic Fragility in Dual Banking Systems: A Bayesian Spatial Contagion Analysis across Emerging Markets\"",
+    "doi": "10.17632/4g2ggbkb7h",
+    "doiUrl": "https://doi.org/10.17632/4g2ggbkb7h",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-29",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Novia Sari"
+    ],
+    "countries": [],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.17632/4g2ggbkb7h",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7203501261",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.654Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "68dcebd3bcee708e86bc",
+    "entity": "works",
+    "id": "W7240552716",
+    "title": "Para além do tradicionalismo: uma análise sistêmico-funcional para a educação básica",
+    "name": "Para além do tradicionalismo: uma análise sistêmico-funcional para a educação básica",
+    "doi": "10.29327/51009009",
+    "doiUrl": "https://doi.org/10.29327/51009009",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-28",
+    "citedByCount": 0,
+    "type": "book",
+    "authors": [
+      "Arlete Ribeiro Nepomuceno",
+      "Maria Clara Gonçalves Ramos",
+      "Vera Lúcia Viana de Paes",
+      "M A G Maia",
+      "Maria de Lourdes Guimarães de Carvalho"
+    ],
+    "countries": [],
+    "isOpenAccess": false,
+    "openAccessUrl": "",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "pt",
+    "openAlexUrl": "https://openalex.org/W7240552716",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.654Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "cc61d7be1fdfe0261434",
+    "entity": "works",
+    "id": "W7240224448",
+    "title": "Increased complexity and incomplete conservation of human distal lung regeneration.",
+    "name": "Increased complexity and incomplete conservation of human distal lung regeneration.",
+    "doi": "10.17632/7ngwtg33m2",
+    "doiUrl": "https://doi.org/10.17632/7ngwtg33m2",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-27",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Hans Snoeck"
+    ],
+    "countries": [],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.17632/7ngwtg33m2",
+    "funders": [
+      "Stony Wold-Herbert Fund",
+      "National Institutes of Health"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320307468",
+      "https://openalex.org/F4320332161"
+    ],
+    "grants": [
+      "Stony Wold-Herbert Fund",
+      "National Institutes of Health"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7240224448",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.654Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "8d74c38d8aacda4ea84d",
+    "entity": "works",
+    "id": "W7240233080",
+    "title": "Topology-informed screening to prioritize pipe additions for hydraulic evaluation",
+    "name": "Topology-informed screening to prioritize pipe additions for hydraulic evaluation",
+    "doi": "10.17632/t2z8hz83bj",
+    "doiUrl": "https://doi.org/10.17632/t2z8hz83bj",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-27",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Jaekyoung Kim",
+      "Samuel Park"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.17632/t2z8hz83bj",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7240233080",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.655Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "eedc8851be1917ef8d67",
+    "entity": "works",
+    "id": "W7240240230",
+    "title": "Replication Data for Slanted-Face Magnetic Repulsion Rings: Torque, Scaling, Stability, and Dynamics",
+    "name": "Replication Data for Slanted-Face Magnetic Repulsion Rings: Torque, Scaling, Stability, and Dynamics",
+    "doi": "10.17632/z7ht4jctz3",
+    "doiUrl": "https://doi.org/10.17632/z7ht4jctz3",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-27",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Chenxi Tao",
+      "Yuting Li",
+      "Beibei Guo"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.17632/z7ht4jctz3",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7240240230",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.655Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "72e688e36b24e7c5630f",
+    "entity": "works",
+    "id": "W7240260464",
+    "title": "A new cytochalasin from the marine-derived fungus Diaporthe sp. P-L3",
+    "name": "A new cytochalasin from the marine-derived fungus Diaporthe sp. P-L3",
+    "doi": "10.25135/rnp.2608.3998",
+    "doiUrl": "https://doi.org/10.25135/rnp.2608.3998",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-27",
+    "citedByCount": 0,
+    "type": "article",
+    "authors": [
+      "Yu-Ting Wu",
+      "Wen-Hui Su",
+      "Tong-Xun Huang",
+      "Zhen-Xiong Lin",
+      "Yingying Lan",
+      "Chien-Chun Liu",
+      "Ta-Hui Lin"
+    ],
+    "countries": [
+      "CN"
+    ],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.25135/rnp.2608.3998",
+    "funders": [
+      "Huaqiao University"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320322182"
+    ],
+    "grants": [
+      "Huaqiao University"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7240260464",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.655Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "18eea782399c8e6c8560",
+    "entity": "works",
+    "id": "W7212496298",
+    "title": "BLOSSOM statistical analysis plan v1.1",
+    "name": "BLOSSOM statistical analysis plan v1.1",
+    "doi": "10.17632/3r47rvgdg7",
+    "doiUrl": "https://doi.org/10.17632/3r47rvgdg7",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-26",
+    "citedByCount": 0,
+    "type": "dataset",
+    "authors": [
+      "Lindsay Wu"
+    ],
+    "countries": [],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.17632/3r47rvgdg7",
+    "funders": [],
+    "funderIds": [],
+    "grants": [],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7212496298",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.656Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "954a3506910a0807e610",
+    "entity": "works",
+    "id": "W7213460057",
+    "title": "New spirostane-type steroidal saponins from Aletris spicata and pancreatic lipase inhibitory activity",
+    "name": "New spirostane-type steroidal saponins from Aletris spicata and pancreatic lipase inhibitory activity",
+    "doi": "10.25135/rnp.2610.4048",
+    "doiUrl": "https://doi.org/10.25135/rnp.2610.4048",
+    "publicationYear": 2027,
+    "publicationDate": "2027-11-26",
+    "citedByCount": 0,
+    "type": "article",
+    "authors": [
+      "Kai-xu Long",
+      "Shuang Zhang",
+      "Qi-Mao Wang",
+      "Li-juan Xiang",
+      "Qun-ying Long",
+      "Yi-rui Liu",
+      "Ying Zhou",
+      "Xin Yin"
+    ],
+    "countries": [],
+    "isOpenAccess": true,
+    "openAccessUrl": "https://doi.org/10.25135/rnp.2610.4048",
+    "funders": [
+      "Health Commission of Guizhou Province",
+      "Department of Education of Guizhou Province"
+    ],
+    "funderIds": [
+      "https://openalex.org/F4320317797",
+      "https://openalex.org/F4320326674"
+    ],
+    "grants": [
+      "Health Commission of Guizhou Province",
+      "Department of Education of Guizhou Province"
+    ],
+    "language": "en",
+    "openAlexUrl": "https://openalex.org/W7213460057",
+    "source": "openalex",
+    "scrapedAt": "2026-12-01T05:17:22.656Z",
+    "actorVersion": "1.1"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "package-release-radar",
+  "version": "1.1.0",
+  "description": "New and recently updated packages from official npm, PyPI, and Crates.io APIs. Filter by ecosystem, keyword, or a watchlist. No API key.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/unit.test.js",
+    "smoke": "node test/run-live.mjs",
+    "bundle": "node tools/bundle-web-ide.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.8.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,24 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "MCP Server Radar output",
+  "properties": {
+    "servers": {
+      "type": "string",
+      "title": "MCP servers",
+      "description": "One item per matching (or newly seen, in alert mode) MCP server.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, timeouts, and notification status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "alertText": {
+      "type": "string",
+      "title": "Alert digest (text)",
+      "description": "Plain-text digest, present only when servers were output.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/ALERT_TEXT"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "type": {
+        "description": "type (string), as returned by the official source. Example: \"who_is_hiring\""
+      },
+      "id": {
+        "description": "id (string), as returned by the official source. Example: \"50338732\""
+      },
+      "company": {
+        "description": "company (string), as returned by the official source. Example: \"Simple Analytics\""
+      },
+      "role": {
+        "description": "role (string), as returned by the official source. Example: \"DevOps Engineer\""
+      },
+      "headline": {
+        "description": "headline (string), as returned by the official source. Example: \"Simple Analytics | DevOps Engineer | REMOTE (worldwide, any\u2026"
+      },
+      "remote": {
+        "description": "remote (boolean), as returned by the official source. Example: true"
+      },
+      "workStyle": {
+        "description": "workStyle (string), as returned by the official source. Example: \"remote\""
+      },
+      "locations": {
+        "description": "locations (array), as returned by the official source. Example: [\"worldwide, any timezone\"]"
+      },
+      "applyUrl": {
+        "description": "applyUrl (string), as returned by the official source. Example: \"https://www.simpleanalytics.com/jobs/devops\""
+      },
+      "urls": {
+        "description": "urls (array), as returned by the official source. Example: [\"https://www.simpleanalytics.com/jobs/devops\", \"https://new\u2026"
+      },
+      "contactEmails": {
+        "description": "contactEmails (array), as returned by the official source. Example: []"
+      },
+      "author": {
+        "description": "author (string), as returned by the official source. Example: \"AdriaanvRossum\""
+      },
+      "postedAt": {
+        "description": "postedAt (string), as returned by the official source. Example: \"2026-11-02T16:01:43.000Z\""
+      },
+      "hnUrl": {
+        "description": "hnUrl (string), as returned by the official source. Example: \"https://news.ycombinator.com/item?id=50338732\""
+      },
+      "threadId": {
+        "description": "threadId (string), as returned by the official source. Example: \"50338728\""
+      },
+      "threadTitle": {
+        "description": "threadTitle (string), as returned by the official source. Example: \"Ask HN: Who is hiring? (November 2026)\""
+      },
+      "threadUrl": {
+        "description": "threadUrl (string), as returned by the official source. Example: \"https://news.ycombinator.com/item?id=50338728\""
+      },
+      "text": {
+        "description": "text (string), as returned by the official source. Example: \"Simple Analytics | DevOps Engineer | REMOTE (worldwide, any\u2026"
+      },
+      "points": {
+        "description": "points (null), as returned by the official source. Example: null"
+      },
+      "commentCount": {
+        "description": "commentCount (number), as returned by the official source. Example: 5"
+      },
+      "productUrl": {
+        "description": "productUrl (string), as returned by the official source. Example: \"https://www.simpleanalytics.com/jobs/devops\""
+      },
+      "domain": {
+        "description": "domain (string), as returned by the official source. Example: \"simpleanalytics.com\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"Simple Analytics \u2014 DevOps Engineer\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"hn-algolia\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Leads",
+      "transformation": {
+        "fields": [
+          "type",
+          "title",
+          "company",
+          "role",
+          "remote",
+          "locations",
+          "points",
+          "author",
+          "domain",
+          "applyUrl",
+          "productUrl",
+          "hnUrl",
+          "postedAt",
+          "contactEmails",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "remote": {
+            "label": "Remote",
+            "format": "boolean"
+          },
+          "applyUrl": {
+            "label": "Apply / product",
+            "format": "link"
+          },
+          "productUrl": {
+            "label": "Product URL",
+            "format": "link"
+          },
+          "hnUrl": {
+            "label": "HN",
+            "format": "link"
+          },
+          "postedAt": {
+            "format": "date"
+          }
+        }
+      }
+    },
+    "jobs": {
+      "title": "Who is hiring",
+      "transformation": {
+        "fields": [
+          "company",
+          "role",
+          "remote",
+          "workStyle",
+          "locations",
+          "applyUrl",
+          "contactEmails",
+          "author",
+          "postedAt",
+          "hnUrl",
+          "threadTitle",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "remote": {
+            "label": "Remote",
+            "format": "boolean"
+          },
+          "applyUrl": {
+            "label": "Apply",
+            "format": "link"
+          },
+          "hnUrl": {
+            "label": "HN",
+            "format": "link"
+          },
+          "postedAt": {
+            "format": "date"
+          }
+        }
+      }
+    },
+    "launches": {
+      "title": "Show HN",
+      "transformation": {
+        "fields": [
+          "title",
+          "points",
+          "commentCount",
+          "author",
+          "domain",
+          "productUrl",
+          "hnUrl",
+          "postedAt",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "productUrl": {
+            "label": "Product",
+            "format": "link"
+          },
+          "hnUrl": {
+            "label": "HN",
+            "format": "link"
+          },
+          "postedAt": {
+            "format": "date"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "type",
+          "id",
+          "company",
+          "role",
+          "headline",
+          "remote",
+          "workStyle",
+          "locations",
+          "applyUrl",
+          "urls",
+          "contactEmails",
+          "author",
+          "postedAt",
+          "hnUrl",
+          "threadId",
+          "threadTitle",
+          "threadUrl",
+          "text",
+          "points",
+          "commentCount",
+          "productUrl",
+          "domain",
+          "title",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "arxivId": {
+        "description": "arxivId (string), as returned by the official source. Example: \"2611.34942\""
+      },
+      "version": {
+        "description": "version (string), as returned by the official source. Example: \"v1\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"Spectrum Adaptation of AI-Native Autoencoder Communications\u2026"
+      },
+      "authors": {
+        "description": "authors (array), as returned by the official source. Example: [\"Yalin E. Sagduyu\", \"Tugba Erpek\"]"
+      },
+      "primaryCategory": {
+        "description": "primaryCategory (string), as returned by the official source. Example: \"cs.NI\""
+      },
+      "categories": {
+        "description": "categories (array), as returned by the official source. Example: [\"cs.NI\", \"cs.AI\", \"eess.SP\"]"
+      },
+      "published": {
+        "description": "published (string), as returned by the official source. Example: \"2026-11-25T18:59:57Z\""
+      },
+      "updated": {
+        "description": "updated (string), as returned by the official source. Example: \"2026-11-25T18:59:57Z\""
+      },
+      "summary": {
+        "description": "summary (string), as returned by the official source. Example: \"End-to-end physical-layer learning replaces separate modula\u2026"
+      },
+      "pdfUrl": {
+        "description": "pdfUrl (string), as returned by the official source. Example: \"https://arxiv.org/pdf/2611.34942v1\""
+      },
+      "absUrl": {
+        "description": "absUrl (string), as returned by the official source. Example: \"https://arxiv.org/abs/2611.34942v1\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"arxiv\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "arXiv papers",
+      "transformation": {
+        "fields": [
+          "arxivId",
+          "title",
+          "authors",
+          "primaryCategory",
+          "categories",
+          "published",
+          "updated",
+          "pdfUrl",
+          "absUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "pdfUrl": {
+            "label": "PDF",
+            "format": "link"
+          },
+          "absUrl": {
+            "label": "Abstract",
+            "format": "link"
+          },
+          "published": {
+            "format": "date"
+          },
+          "updated": {
+            "format": "date"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "arxivId",
+          "version",
+          "title",
+          "authors",
+          "primaryCategory",
+          "categories",
+          "published",
+          "updated",
+          "summary",
+          "pdfUrl",
+          "absUrl",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

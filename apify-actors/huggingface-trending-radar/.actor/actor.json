@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "huggingface-trending-radar",
+  "title": "Hugging Face Trending Radar \u2014 Models, Datasets & Spaces",
+  "description": "Trending and popular models, datasets, and Spaces from the official Hugging Face Hub API. Filter by resource type, search, pipeline tag, and sort (trending, downloads, likes, last modified). Records include id, author, likes, downloads, license, and a Hub URL. No API key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

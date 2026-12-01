@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "arXiv AI Research Radar output",
+  "properties": {
+    "papers": {
+      "type": "string",
+      "title": "Papers",
+      "description": "One item per matching arXiv paper.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Hit counts, timeouts, and filter settings for this run.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Package Release Radar output",
+  "properties": {
+    "packages": {
+      "type": "string",
+      "title": "Package releases",
+      "description": "One item per package version, with ecosystem, name, version, description, publish date, and official URLs.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, filters, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

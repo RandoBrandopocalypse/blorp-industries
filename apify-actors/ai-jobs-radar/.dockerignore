@@ -1,0 +1,14 @@
+node_modules
+storage
+test-output
+*.zip
+test-results
+tools/
+registry/
+test-results-v2/
+test
+web-ide-paste
+PRICING-PROPOSAL.md
+STORE-LISTING.md
+*.md.bak
+.git

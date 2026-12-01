@@ -1,0 +1,24 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Lab Job Alerts output",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "New jobs",
+      "description": "One item per new (or matching, in snapshot mode) job posting.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Per-board fetch counts, failures, and notification status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "alertText": {
+      "type": "string",
+      "title": "Alert digest (text)",
+      "description": "Plain-text digest of new jobs, present only when there are new jobs.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/ALERT_TEXT"
+    }
+  }
+}

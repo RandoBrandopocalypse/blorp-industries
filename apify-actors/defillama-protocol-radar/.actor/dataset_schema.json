@@ -1,0 +1,125 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "type": {
+        "description": "type (string), as returned by the official source. Example: \"protocol\""
+      },
+      "name": {
+        "description": "name (string), as returned by the official source. Example: \"Binance CEX\""
+      },
+      "symbol": {
+        "description": "symbol (string), as returned by the official source. Example: \"BNB\""
+      },
+      "category": {
+        "description": "category (string), as returned by the official source. Example: \"CEX\""
+      },
+      "chain": {
+        "description": "chain (string), as returned by the official source. Example: \"Multi-Chain\""
+      },
+      "chains": {
+        "description": "chains (array), as returned by the official source. Example: [\"Ethereum\", \"Bitcoin\", \"Solana\", \"Binance\", \"Tron\", \"Ripple\u2026"
+      },
+      "tvlUsd": {
+        "description": "tvlUsd (number), as returned by the official source. Example: 109876573641.15508"
+      },
+      "change1d": {
+        "description": "change1d (number), as returned by the official source. Example: 2.9769177119268306"
+      },
+      "change7d": {
+        "description": "change7d (number), as returned by the official source. Example: -0.972439434372717"
+      },
+      "apy": {
+        "description": "apy (null), as returned by the official source. Example: null"
+      },
+      "apyBase": {
+        "description": "apyBase (null), as returned by the official source. Example: null"
+      },
+      "apyReward": {
+        "description": "apyReward (null), as returned by the official source. Example: null"
+      },
+      "slug": {
+        "description": "slug (string), as returned by the official source. Example: \"binance-cex\""
+      },
+      "url": {
+        "description": "url (string), as returned by the official source. Example: \"https://www.binance.com\""
+      },
+      "description": {
+        "description": "description (string), as returned by the official source. Example: \"Binance is a cryptocurrency exchange which is the largest e\u2026"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"defillama\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "DeFiLlama records",
+      "transformation": {
+        "fields": [
+          "type",
+          "name",
+          "symbol",
+          "category",
+          "chains",
+          "tvlUsd",
+          "change1d",
+          "change7d",
+          "apy",
+          "url",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Source",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "type",
+          "name",
+          "symbol",
+          "category",
+          "chain",
+          "chains",
+          "tvlUsd",
+          "change1d",
+          "change7d",
+          "apy",
+          "apyBase",
+          "apyReward",
+          "slug",
+          "url",
+          "description",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

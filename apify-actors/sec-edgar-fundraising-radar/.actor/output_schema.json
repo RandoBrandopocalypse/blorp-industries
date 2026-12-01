@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "SEC EDGAR Fundraising Radar output",
+  "properties": {
+    "filings": {
+      "type": "string",
+      "title": "SEC filings",
+      "description": "One item per Form D or 8-K filing, with company, CIK, form type, filing date, accession number, item summary, and official URLs.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, filters, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

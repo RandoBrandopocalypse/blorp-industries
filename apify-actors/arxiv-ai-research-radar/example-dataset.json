@@ -1,0 +1,639 @@
+[
+  {
+    "recordId": "b20946ff308422296699",
+    "arxivId": "2611.40499",
+    "version": "v1",
+    "title": "A machine learning model to predict proper orbital elements for main-belt asteroid family classification",
+    "authors": [
+      "Yang Shen",
+      "Kavi Dey",
+      "Sam Hadden",
+      "Kathryn Volk",
+      "Daniel Tamayo"
+    ],
+    "primaryCategory": "astro-ph.EP",
+    "categories": [
+      "astro-ph.EP",
+      "astro-ph.IM",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:42:54Z",
+    "updated": "2026-11-30T05:42:54Z",
+    "summary": "While fragments from asteroid collisions are born on nearly identical orbits, their shared eccentricity and inclination oscillations get out of phase with one another over time. This scrambling makes it hard to identify which fragments belong to the same collisional family when making observations at the present day. A powerful tool for overcoming this problem is the calculation of proper orbital elements, which are approximately conserved quantities that would be shared by collisional fragments and provide a transformed space in which to identify clusters of family members. Traditionally, estimating proper elements for main-belt asteroids requires performing Fourier analysis of multi-Myr numerical integrations, requiring approximately 30 minutes per asteroid with current hardware. Given the order-of-magnitude increase in main-belt asteroids expected by LSST, this approach would require of order 2.5 million CPU hours to assign new detections to known families. To mitigate this computational bottleneck, we present a machine learning model to predict main-belt asteroids' proper elements. Our XGBoost model is trained on the catalogue of proper elements for 1.25 million main-belt asteroids derived through traditional methods by Nesvorný et al. (2024). The resulting predictions achieve Root Mean Square (RMS) error of 0.013 for proper eccentricity predictions and 0.0056 for sin(inclination). We obtain an over 150,000-fold speedup in estimating proper elements relative to traditional N-body methods, which could prove a useful tool for asteroid family identification with the LSST survey. We find that using our predicted proper elements, 95% of a sample of held out asteroids are correctly assigned to their known family (or to no family for asteroids with no known family).",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40499v1",
+    "absUrl": "https://arxiv.org/abs/2611.40499v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.941Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "5d8dbb3138f71937888b",
+    "arxivId": "2611.40496",
+    "version": "v1",
+    "title": "Exact theory of next-token prediction",
+    "authors": [
+      "Mengyao An",
+      "Haiping Huang"
+    ],
+    "primaryCategory": "stat.ML",
+    "categories": [
+      "stat.ML",
+      "cond-mat.dis-nn",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:41:11Z",
+    "updated": "2026-11-30T05:41:11Z",
+    "summary": "The next-token prediction ability of self-attention-based transformer is studied by using statistical mechanics and random matrix theory. Our study constructs an exact theory of free energy, state equation, and test-error scaling behavior in both finite and infinite context-length settings. In particular, a double descent phenomenon is revealed for zero-temperature learning, suggesting that the data load and the context length are coupled. In the presence of infinite context length, the errors are exactly those of deterministic ridge shrinkage. Theory predicts all single-instance learning of finite but large token dimension.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40496v1",
+    "absUrl": "https://arxiv.org/abs/2611.40496v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.948Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "251f20b55261b2d7d43b",
+    "arxivId": "2611.40488",
+    "version": "v1",
+    "title": "X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots",
+    "authors": [
+      "Kaige Liu",
+      "Wentao Dong",
+      "Kangning Yin",
+      "Yiming Sun",
+      "Yang Tang",
+      "Yang Li",
+      "Ming Zhou",
+      "Weinan Zhang"
+    ],
+    "primaryCategory": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.GT",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:36:20Z",
+    "updated": "2026-11-30T05:36:20Z",
+    "summary": "High-dynamic robot-to-robot interaction, exemplified by boxing, remains a major challenge for fully autonomous humanoid operation. Existing adversarial policies are typically learned via self-play on a single humanoid embodiment. Although this paradigm has made significant progress, extending such capabilities to cross-embodiment scenarios remains an open challenge due to the diverse morphologies and dynamic constraints of different humanoid embodiments. To bridge this gap, we present X-Box, a hierarchical framework that decouples cross-embodiment motion tracking from adversarial strategy learning while sharing a single parameter set across all participating embodiments. The framework features a low-level morphology-aware whole-body tracker that injects skeletal topology via a graph neural network to generalize dynamic skills across diverse humanoid embodiments, and leverages a high-level policy-space response oracle (PSRO) module to learn distinct, transferable counter-strategies. Extensive experiments across four humanoid embodiments show that our method substantially improves cross-embodiment skill transfer and achieves a 97.6\\% win rate against the state-of-the-art method. Furthermore, real-world deployments on physical A3 and G1 robots confirm the framework's robustness, achieving stable, zero-fall autonomous combat despite real-world sensing occlusions. Project page: https://sites.google.com/view/x-box-humanoid.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40488v1",
+    "absUrl": "https://arxiv.org/abs/2611.40488v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.949Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "12efa6cbd989c7e424c3",
+    "arxivId": "2611.40487",
+    "version": "v1",
+    "title": "Evaluating LLM Translation for Prompt-Enhanced ACT-R and Soar Models",
+    "authors": [
+      "Parth Ganeriwala",
+      "Siyu Wu",
+      "Siddhartha Bhattacharyya",
+      "Frank E. Ritter"
+    ],
+    "primaryCategory": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LO"
+    ],
+    "published": "2026-11-30T05:36:18Z",
+    "updated": "2026-11-30T05:36:18Z",
+    "summary": "Translating cognitive models across heterogeneous cognitive architectures is a critical yet unresolved challenge in computational cognitive science, with significant implications for model reusability, interoperability, and cross-framework validation. This paper explores the feasibility of using a Large Language Model (LLM) to facilitate automated translation between ACT-R and Soar, two widely adopted cognitive modeling frameworks. We explore the feasibility of LLM-assisted translation and identify translation patterns, offering a methodological foundation for future quantitative evaluation. Through a series of controlled translation experiments and iterative prompt engineering cycles, we identify and validate a generalized translation pattern that supports bi-directional model interoperability. Our findings reveal that while LLMs demonstrate promising capabilities in syntactic scaffolding and partial semantic mapping, human-in-the-loop intervention remains critical for ensuring executable and cognitively plausible model outputs. The study offers insights into the potentials and limitations of leveraging LLMs for cross-architecture translation and provides a methodological foundation for future research on automated cognitive model transformation and hybrid architecture integration.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40487v1",
+    "absUrl": "https://arxiv.org/abs/2611.40487v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.950Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "0df7d4788daf89c33190",
+    "arxivId": "2611.40486",
+    "version": "v1",
+    "title": "A Shared Future-Attention Direction in Key Space for KV Cache Eviction",
+    "authors": [
+      "Hikaru Shijo",
+      "Yutaka Yoshihama"
+    ],
+    "primaryCategory": "cs.CL",
+    "categories": [
+      "cs.CL"
+    ],
+    "published": "2026-11-30T05:35:59Z",
+    "updated": "2026-11-30T05:35:59Z",
+    "summary": "Long-context inference is increasingly constrained by the memory and computation of the key-value (KV) cache. We show that cumulative future attention can be accurately approximated by a single linear direction in key space. After correcting for RoPE-induced rotations, this direction exhibits a dominant component shared across inputs within each model, layer, and KV head. Based on this finding, we propose FAS-KV, which learns a shared future-attention direction offline and scores cached tokens using a single key-space projection at runtime. At inference time, the method requires neither future queries nor access to attention matrices, making it lightweight and compatible with FlashAttention. Across LongBench, RULER, and Needle-in-a-Haystack, FAS-KV achieves the best or near-best performance among eviction methods, while maintaining low scoring overhead.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40486v1",
+    "absUrl": "https://arxiv.org/abs/2611.40486v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.950Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "f606f969b8b649742de0",
+    "arxivId": "2611.40483",
+    "version": "v1",
+    "title": "TILES: Measuring What Enterprise Context Adds to Frontier Models on Enterprise Transformation Tasks",
+    "authors": [
+      "Anirudh Sriram",
+      "Kabir Nagrecha",
+      "Athena Gao"
+    ],
+    "primaryCategory": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:33:07Z",
+    "updated": "2026-11-30T05:33:07Z",
+    "summary": "Enterprise transformation work depends on facts that exist only inside one organization, so a strong general model can still fail at it. We introduce TILES, a 42-task benchmark of enterprise-transformation work in which every task is labeled by where its answer can come from: only the customer's systems (contamination-proof), public ERP knowledge (public), or the prompt alone (control). We measure the Enterprise Transformation Index (ETI), the accuracy gain a fixed model gets from a curated tenant corpus, for five frontier models. Simple retrieval from the corpus raises accuracy by 28.9 points on average, and a knowledge-base agent by 26.6. The gain is 64.3 points on contamination-proof tasks, 18.1 on public tasks and indistinguishable from zero on control tasks, which is what supplied knowledge, rather than a grading artifact, would produce. Context also shrinks the gap between the strongest and weakest model from 22 points to 8.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40483v1",
+    "absUrl": "https://arxiv.org/abs/2611.40483v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.952Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "36b1a95e3c7e255b3cee",
+    "arxivId": "2611.40479",
+    "version": "v1",
+    "title": "Enabling Formal Verification in a Common Model of Cognition",
+    "authors": [
+      "Parth Ganeriwala",
+      "Miki Matsumuro",
+      "Frank E. Ritter",
+      "Siddhartha Bhattacharyya"
+    ],
+    "primaryCategory": "cs.LO",
+    "categories": [
+      "cs.LO",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T05:32:32Z",
+    "updated": "2026-11-30T05:32:32Z",
+    "summary": "The development of accurate and efficient cognitive models remains a central challenge in cognitive science and artificial intelligence. This paper introduces a novel methodology that integrates formal verification techniques into cognitive model development, using the Common Model of Cognition (CMoC) as a unifying framework. By translating cognitive models into state machine representations, we enable automated analysis through formal verification tools such as nuXmv. We demonstrate this approach using three toy models, covering procedural execution, memory retrieval, and problem solving, which are developed in both the ACT-R and Soar architectures. These models are transformed into state transition systems to verify properties such as correctness (i.e., task completion) and haltability (i.e., guaranteed termination). Our method offers a pathway to increasing confidence in model behavior and reveals insights into the minimal constructs required to represent and translate cognitive architectures into formal verification environments. This work highlights the viability of CMoC as a state machine framework suitable for formal reasoning, and offers a pathway toward rapid, accurate, and architecture-neutral cognitive model development. We conclude by outlining how these foundations can support the creation of a high-level modeling language and compiler that bridges symbolic cognitive architectures with formal methods from computer science.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40479v1",
+    "absUrl": "https://arxiv.org/abs/2611.40479v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.953Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "21ae8e4cc321b7347a18",
+    "arxivId": "2611.40477",
+    "version": "v1",
+    "title": "Cumulative Regret Analysis of the Piyavskii-Shubert Algorithm in Lipschitz Bandits",
+    "authors": [
+      "Yusuke Ozaki",
+      "Chong Liu"
+    ],
+    "primaryCategory": "cs.LG",
+    "categories": [
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:30:46Z",
+    "updated": "2026-11-30T05:30:46Z",
+    "summary": "The Piyavskii-Shubert (PS) algorithm is a classical method for optimizing functions with Lipschitz constant $L$, but the order of the cumulative regret that it attains in Lipschitz bandits is not well understood. We analyze the cumulative regret of the PS algorithm and of its extension to noisy observations in the original space of input dimension $d$. In the noiseless setting, we show for every $d$ that the upper bound on the cumulative regret of the PS algorithm matches a lower bound in order. In particular, in one dimension the cumulative regret is at most $2L$ regardless of the horizon $T$. In the noisy setting, we propose Lipschitz Propagation Upper Confidence Bound (LiP-UCB), which propagates confidence intervals estimated from nearby observations across the space through Lipschitz continuity. LiP-UCB shares nearby observations without requiring a fixed number of repetitions at the same point and satisfies a high-probability upper bound on the cumulative regret, and its expected cumulative regret matches, up to a logarithmic factor, the order of the lower bound that we prove under Gaussian noise.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40477v1",
+    "absUrl": "https://arxiv.org/abs/2611.40477v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.953Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d0d90a962968bdbbab34",
+    "arxivId": "2611.40469",
+    "version": "v1",
+    "title": "KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches",
+    "authors": [
+      "Hangyu Liang",
+      "Zeyu Mi"
+    ],
+    "primaryCategory": "cs.DC",
+    "categories": [
+      "cs.DC",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T05:24:20Z",
+    "updated": "2026-11-30T05:24:20Z",
+    "summary": "Long context is what lets an LLM serve real workloads: a single request can carry an entire repository, a document collection, or a long agent trajectory. It also makes the KV Cache, rather than the model weights, the dominant serving cost, because the cache grows linearly with the context and every decode step rereads all of it. Eviction, sparse attention, and low-bit quantization shrink this cost by changing which K/V entries attention sees or what values they carry, so accuracy that holds on short prompts can collapse on the long-context tasks these systems target. Lossless compression can reduce KV storage while preserving every original K/V bit. Prior uses of lossless compression include shrinking static weights and reducing KV transfers between workers. Applying it to resident KV, however, requires the serving system to compress pages online as they fill, manage them independently as requests progress, and keep them accessible to decode attention. We present KVSeal, which makes lossless compression the resident form of the KV Cache. We exploit the strong concentration of BF16 KV exponents to design a lossless page format with fixed-length codes and bounded escape storage. Each compressed page carries its own encoded values and escape records, allowing it to be stored, reconstructed bit for bit, and consumed by attention independently of other pages. A compression-aware page lifecycle manages raw and compressed pages as the cache grows. During decode, attention reads both formats and reconstructs compressed values as it consumes them. KVSeal achieves about $1.3\\times$ resident KV compression, up to $1.27\\times$ decode attention speedup over FlashAttention-2, and up to $1.19\\times$ end-to-end decode speedup over stock vLLM.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40469v1",
+    "absUrl": "https://arxiv.org/abs/2611.40469v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.954Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "0ddec0b3f56e20f4e7d2",
+    "arxivId": "2611.40463",
+    "version": "v1",
+    "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
+    "authors": [
+      "Ziyang Song",
+      "Ran Zhang",
+      "Jinxu Xiang",
+      "Alan Zhao"
+    ],
+    "primaryCategory": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.GR"
+    ],
+    "published": "2026-11-30T05:19:07Z",
+    "updated": "2026-11-30T05:19:07Z",
+    "summary": "Instruction-based video motion editing provides an intuitive way to apply precise, language-guided modifications to human actions in a video while preserving the original appearance, scene, and unaffected motion. However, this task remains challenging due to the scarcity of paired real-video editing data. To overcome this bottleneck, we present VMEdit, a zero-shot video motion editing framework that requires neither paired real-video supervision nor a cascaded inference pipeline. Our key idea is to learn instruction-based motion editing on coarse visual proxies rendered from accessible 3D motion pairs, while jointly learning an auxiliary motion-guided video generation task that bridges the proxy and real-video domains. This cross-domain alignment enables the instruction-conditioned editing capability learned on proxies to directly transfer to real videos at inference. To construct accurate proxy editing supervision, we further develop a self-improving annotation agent that combines MLLM visual reasoning with 3D kinematic analysis. On our newly established VMEBench, VMEdit significantly outperforms existing methods in motion editing accuracy while maintaining competitive preservation of visual appearance and unaffected motion. Project page: https://szy-young.github.io/vmedit",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40463v1",
+    "absUrl": "https://arxiv.org/abs/2611.40463v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.955Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "72a8d0b6f530b396c62b",
+    "arxivId": "2611.40462",
+    "version": "v1",
+    "title": "Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents",
+    "authors": [
+      "Xiaohe Bo",
+      "Xueyang Feng",
+      "Rui Li",
+      "Zihang Tian",
+      "Xu Chen",
+      "Quanyu Dai"
+    ],
+    "primaryCategory": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30T05:17:46Z",
+    "updated": "2026-11-30T05:17:46Z",
+    "summary": "In emotional support conversations, user needs are dynamic, shifting across turns between emotional soothing, cognitive guidance, and their combinations. Existing methods often optimize a single user-state objective, such as emotional relief or cognitive growth, making it difficult to capture such need shifts. In this paper, we formulate emotional support dialogue as a need-aware multi-objective optimization problem, where agents learn to generate responses that balance multiple support objectives according to users' evolving needs. We propose MindFlow, a psychologically grounded user simulator that tracks users' emotional and cognitive needs at each turn, derives state-dependent preference vectors from personalized arousal curves, and models mental-state transitions with a dual-process system. Building on MindFlow, we introduce NeMo, a need-aware multi-objective reinforcement learning framework that estimates local multi-turn effects through forward simulation and dynamically aggregates emotional and cognitive rewards based on current support preferences. By converting delayed, multi-dimensional feedback into step-level optimization signals, NeMo improves credit assignment and aligns policy learning with long-term user-state improvement. Experiments show that NeMo consistently improves user-side state metrics and response-level supportive quality, with robust generalization under both Sim2Sim and Sim2Real evaluations.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40462v1",
+    "absUrl": "https://arxiv.org/abs/2611.40462v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.955Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "441d22bd27fabccf5924",
+    "arxivId": "2611.40458",
+    "version": "v1",
+    "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+    "authors": [
+      "Min-Young Yu",
+      "Hanul Kim"
+    ],
+    "primaryCategory": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:12:48Z",
+    "updated": "2026-11-30T05:12:48Z",
+    "summary": "Communication barriers between site managers and a growing foreign workforce are a serious safety risk on construction sites. General-purpose translation applications misread construction-specific terminology, including Japanese-derived site slang, and such errors can become a latent cause of serious accidents. We propose a real-time, domain-specific translation system that combines a small language model (sLLM) with retrieval-augmented generation (RAG). Using LLM-based synthetic data generation, we build a Korean-English parallel corpus of 750 sentences centered on 50 key construction terms, and compare six configurations: a multilingual NMT baseline (M2M100 1.2B), its LoRA fine-tuned variant, a general-purpose sLLM (Gemma 3 4B), a fine-tuned Gemma 3 4B, the fine-tuned model with RAG, and the proposed Gemma 3 4B with RAG, which retrieves exact term translations from an external knowledge base. On 250 held-out sentences, the proposed model attains the highest semantic accuracy (COMET 0.846, against 0.833 for the fine-tuned sLLM and 0.770 for the zero-shot sLLM) without any parameter update, while fine-tuning yields the highest lexical overlap (BLEU 23.35, chrF 59.20). Adding RAG to an already fine-tuned model brings no gain, which we interpret as redundant knowledge. A qualitative case study of a safety-relevant term shows that RAG avoids the transliteration and unrelated-word errors of the other systems. These results suggest that RAG is an efficient and easily maintainable route to on-device, domain-specific translation in safety-critical settings.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40458v1",
+    "absUrl": "https://arxiv.org/abs/2611.40458v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.956Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "659682ab7c517c7286e7",
+    "arxivId": "2611.40453",
+    "version": "v1",
+    "title": "PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies",
+    "authors": [
+      "Duy Tran Thanh",
+      "Thien-Phuc Doan",
+      "Long Nguyen-Vu",
+      "Ngo Tan Vu Khanh"
+    ],
+    "primaryCategory": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "published": "2026-11-30T05:09:23Z",
+    "updated": "2026-11-30T05:09:23Z",
+    "summary": "Vision-language-action (VLA) policies achieve strong results in robot manipulation. Their size makes deployment on robot hardware costly, so they are pruned. Current methods select the components to remove with importance scores borrowed from language-model pruning. These scores are computed without running the policy. They can select components that the closed-loop policy cannot run without. One aggregate success rate does not reveal this error. We propose PruneCheck, a closed-loop pruning framework that selects the components to keep by paired ablation instead of by score. Cheap scores only rank the candidates. Exact paired tests on identical initial states, registered in advance, decide which candidate is kept. On eight public VLA-Adapter checkpoints, PruneCheck reduces 24 gated fusion connections to one while preserving task success on all eight. The learned gate selects a sufficient connection on five checkpoints. Block Influence, the score of ShortGPT and EfficientVLA, does so on two. Its choices reduce success from 100% to 0% on one task suite. On the shipped checkpoint, the pruned policy reaches 91.8% success against 93.0% over 500 episodes. PruneCheck costs 6 to 9 GPU-hours per checkpoint on one GPU.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40453v1",
+    "absUrl": "https://arxiv.org/abs/2611.40453v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.957Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "daabb96ae81bd6183fff",
+    "arxivId": "2611.40448",
+    "version": "v1",
+    "title": "Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model",
+    "authors": [
+      "Yifei Yuan",
+      "Xianlian Zhou"
+    ],
+    "primaryCategory": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T05:03:25Z",
+    "updated": "2026-11-30T05:03:25Z",
+    "summary": "Generalist motion-tracking policies trained on hundreds of hours of motion capture reproduce diverse human movements with humanoid robots and torque-driven characters. However, extending this capability to musculoskeletal models remains costly because of their more complex joint structures and muscle geometry, together with the need to control hundreds of redundant muscles. We present Myodyssey, a muscle-driven motion generalist for a 354-muscle full-body model, trained through a differentiable musculoskeletal world model. The world model computes muscle forces and joint torques analytically using a fitted surrogate of the muscle geometry and learns only the skeletal and contact dynamics from these torques, accelerating policy learning relative to an activation-input world model. The policy likewise observes its muscles through the joint torques, making its observation invariant to activation differences in the torque-null space that produce no net torque. Under the same effort penalty, this observation reduces excess muscle effort from 232 to 38%. Trained on 175 h of flat-ground motion, Myodyssey tracks 97.8% of the motions of 8 held-out subjects and all 108 test motions from KIT, an unseen dataset, under a 0.5 m tracking threshold. Further training on the full 182 h library with a local heightmap extends the policy to terrain, with 92 to 100% success on stairs, ramps, seats and box steps and 81% on KIT terrain, while retaining 98.2% flat-ground success. The flat-ground policy reaches about 90% validation success under the 0.5 m threshold after about 25 min, and both training stages run to early stopping in about 11 h on a single RTX PRO 6000 GPU. These results show that exploiting known muscle mechanics in both dynamics learning and policy observation enables efficient training of muscle-driven generalists with broad motion coverage and lower excess muscle effort.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40448v1",
+    "absUrl": "https://arxiv.org/abs/2611.40448v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.957Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "f289c4f973444981e874",
+    "arxivId": "2611.40443",
+    "version": "v1",
+    "title": "Vision Transformers Need Separated Local and Global Information Processing",
+    "authors": [
+      "Mingze Ma",
+      "Ravi Garg",
+      "Simon Lucey"
+    ],
+    "primaryCategory": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:57:04Z",
+    "updated": "2026-11-30T04:57:04Z",
+    "summary": "Self-supervised vision transformers have become common foundation models for several applications. However, when trained at scale, these models suffer from degraded local feature representations, in which often uninformative image-background patches store global class information. While several interventions have been proposed to detect and alleviate this problem, the underlying mechanism responsible for the formation of these global tokens remains underexplored. In this work, we investigate the root cause of this information leakage from the global [CLS] token to local patch tokens. Our analysis identifies local patch tokens' direct readout of global [CLS] information through self-attention as one of the direct causes of this phenomenon. We show that direct [CLS] readout precedes the emergence of high-norm tokens and attention sinks. Preventing the readout can remarkably enhance the local feature quality of vision transformers. Simply removing the problematic pathway from corrupted pretrained models improves performance on several dense tasks, including object discovery and zero-shot segmentation. We show that it is possible to further clean corrupted pretrained models through (i) value-projection-matrix surgery using calibration images or (ii) fine-tuning vision transformers (ViTs) to minimize the long tail of patch-to-[CLS] attention without using registers. Our experiments show that restricting patch-to-[CLS] attention consistently repairs ViTs exhibiting global-information-sink behavior and improves their performance on dense downstream tasks.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40443v1",
+    "absUrl": "https://arxiv.org/abs/2611.40443v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.958Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "1472d6ee27fca885775f",
+    "arxivId": "2611.40442",
+    "version": "v1",
+    "title": "The Fault in Our Metrics: Revisiting Generative Model Evaluation with Chamfer Distance",
+    "authors": [
+      "Chirag Vashist",
+      "Vaibhav Santhosh",
+      "Tristan Engst",
+      "Yanshu Zhang",
+      "Ke Li"
+    ],
+    "primaryCategory": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T04:56:59Z",
+    "updated": "2026-11-30T04:56:59Z",
+    "summary": "Evaluation metrics decide which image generative models are judged better, yet widely used metrics are either uninformative or unreliable. Generative performance should be evaluated across two separate axes: the realism of the generated samples and their coverage of the real distribution. Most popular metrics, like FID and $\\text{FD}_{\\text{DINOv2}}$, report a single symmetric score that conflates these two axes, which makes diagnosing and comparing models hard. A second family of metrics addresses this limitation by reporting along the two axes separately. We call such metrics disentangled, and they include Precision/Recall and Density/Coverage. However, we show that existing disentangled metrics approximate empirical distributions with oversized volumes, which can cause them to admit off-manifold samples. This causes these metrics to respond unreliably to simple distributional changes and image distortions. We propose Chamfer distance, an intuitive disentangled metric that directly measures cross-set nearest-neighbor distances between real and generated samples. We show that the resulting one-sided distances provide interpretable signals for fidelity and diversity, respond reliably to simple distributional changes, and remain computationally efficient.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40442v1",
+    "absUrl": "https://arxiv.org/abs/2611.40442v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.958Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "1a6e06f54a2f5dcdb600",
+    "arxivId": "2611.40439",
+    "version": "v1",
+    "title": "What Should Remain After Forgetting? Rethinking LLM Unlearning as Predictive Posterior Correction",
+    "authors": [
+      "Jingyue Cong",
+      "Andy Song",
+      "Alexis Horde-Vo",
+      "Kai Wei",
+      "Li Shen",
+      "Yameng Peng",
+      "Feng Liu",
+      "Estrid He"
+    ],
+    "primaryCategory": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T04:56:07Z",
+    "updated": "2026-11-30T04:56:07Z",
+    "summary": "LLM unlearning is often implemented by assigning surrogate targets, such as refusal, uniformity, or likelihood suppression, to forget-related prompts. We argue that this surrogate assignment view is misaligned with the counterfactual goal of unlearning: recovering the retain-only predictive posterior. This mismatch is especially problematic in mixed-evidence regimes, where a response may be associated with forgotten evidence while still being partially supported by retained evidence. We propose EASE (Evidence Attribution and Subtraction Estimator), a logit-space posterior-correction method that estimates the forget-induced component of the deployed model's predictive support and subtracts it at inference time. EASE uses lightweight deletion and compensation assistants to remove forget-neighbour evidence while restoring nearby retain-supported evidence. We formalize the suppression-scope dilemma and provide guarantees showing when posterior correction recovers the retain-only posterior. Experiments on TOFU and MUSE show that EASE improves forgetting-retention trade-offs over strong baselines, achieving the best aggregate score in 5/6 main TOFU settings, reducing mixed-query semantic leakage by 22.2%, and matching or exceeding full-retain baselines with 9x fewer retain examples. Our code is available at https://github.com/JingyueCong/EASE.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40439v1",
+    "absUrl": "https://arxiv.org/abs/2611.40439v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.959Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d68e6cf2630f3d50a218",
+    "arxivId": "2611.40429",
+    "version": "v1",
+    "title": "Molecular Strings for LLM Reasoning: Unit-Query Alignment and Representational Locality as Design Principles",
+    "authors": [
+      "Gunwook Nam",
+      "Gaeun Sun",
+      "Yousung Jung"
+    ],
+    "primaryCategory": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:46:34Z",
+    "updated": "2026-11-30T04:46:34Z",
+    "summary": "Molecular strings interface chemical structures with large language models (LLMs), yet the features supporting molecular reasoning remain unclear. We propose two design principles: unit-query alignment, whereby units correspond to queried chemical concepts, and representational locality, whereby structural edits remain local in the string. We instantiate both in LAUGHS, a hierarchy of named moieties with explicit linkers, locants and unit boundaries. In instruction-guided editing, LAUGHS raised exact-match accuracy from 48.4% for SMILES to 67.7%, reaching 78.6% with a locality-preserving variant. Introducing query-aligned units improved substructure recognition while reducing generated tokens by up to 70%. LAUGHS also strengthened property-guided redesign, particularly for complex molecules, and produced more high-scoring trajectories on the harder objectives in oracle-guided optimization. Controlled changes to serialization and naming probe the respective contributions of locality and alignment, supporting them as testable criteria for molecular representation design with potential relevance to other structured scientific data.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40429v1",
+    "absUrl": "https://arxiv.org/abs/2611.40429v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.959Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "6b038b083e1088aea59c",
+    "arxivId": "2611.40428",
+    "version": "v1",
+    "title": "RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation",
+    "authors": [
+      "Zihan Yang",
+      "Zhangzheng Tu",
+      "Weiye Hu",
+      "Baijun Chen",
+      "Zanxin Chen",
+      "Xiangwei Jiang",
+      "Xiaokang Yang",
+      "Yao Mu"
+    ],
+    "primaryCategory": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:46:16Z",
+    "updated": "2026-11-30T04:46:16Z",
+    "summary": "While general-purpose large models increasingly demonstrate the ability to directly generate robot actions, their high inference latency creates a fundamental timescale dilemma in continuous physical execution: short execution horizons incur prohibitive decision overhead, whereas fixed long horizons suffer from open-loop blindness during fine-grained contact or unexpected anomalies. To resolve this conflict, we propose MATCH (Monitoring-Augmented Task and Control Hierarchy), a closed-loop multi-timescale framework for direct end-effector control that dynamically adapts high-level decision frequency to low-level physical states. Within MATCH, a single generalist model jointly synthesizes reusable subtask plans, multi-granularity action batches, and executable task-conditioned monitoring criteria. During execution, a lightweight local monitor evaluates physical conditions at control-step resolution, sustaining long-horizon execution in stable free-space phases while triggering immediate mid-batch interruption and feedback-driven replanning upon anomalies or fine-alignment needs. Evaluated across six RoboDojo manipulation tasks, MATCH boosts the average task score from 0.338 to 0.683 while reducing action decision batches by 24.6%, outperforming direct model control even with lower reasoning effort. Ablations confirm that these gains stem from the tight closed-loop coupling of planning, adaptive horizons, and runtime monitoring rather than merely reducing query frequency.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40428v1",
+    "absUrl": "https://arxiv.org/abs/2611.40428v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.960Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "f54dab72504ca0297f67",
+    "arxivId": "2611.40424",
+    "version": "v1",
+    "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
+    "authors": [
+      "Kang Feng",
+      "Yi Wang",
+      "Jian Wang",
+      "Lin Shen",
+      "Dong Liu",
+      "Weijie Wang",
+      "Mingcai Yuan",
+      "Chang Xu",
+      "Shaobo Wang",
+      "Huijun Zhang",
+      "Shaolei Yang",
+      "Xiaoye Qu",
+      "Zhijun Tu",
+      "Anna Wang",
+      "Shengqiang Liu",
+      "Rachel"
+    ],
+    "primaryCategory": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.MM"
+    ],
+    "published": "2026-11-30T04:38:42Z",
+    "updated": "2026-11-30T04:38:42Z",
+    "summary": "As embodied agents take on customer-facing roles in retail, food service, and reception, evaluating how reliably they interact in shared physical environments becomes a practical requirement for real-world applications. The evidence needed to interpret a request is distributed across people, speech, objects, and actions, and changes as the interaction unfolds. The agent's own actions shape how people respond, while local rules and social boundaries constrain how it can achieve a goal. Evaluating these systems therefore requires evidence about both how an interaction unfolds and what it accomplishes. We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception, proactive service, full-duplex interaction, and task-oriented interaction. The final evaluation dataset comprises 1,507 interaction sessions, drawn from robot sessions collected with full participant consent, de-identified robot deployment recordings, recordings derived from a public dataset, actor-enacted recordings based on actual user requests, and model-generated audiovisual material. We compare five real-time multimodal services using controlled audiovisual replay and task-specific protocols, scoring their observable responses. A responsive closed-loop protocol is also specified for settings in which people and task state change after the system acts. Scoring additionally assesses whether an agent can adapt the requested means and still achieve a permissible goal under contextual constraints. The evaluation reveals complementary strengths in perception, turn timing, and task follow-through, but across the evaluated capabilities, no tested configuration performed consistently well throughout complex service interactions.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40424v1",
+    "absUrl": "https://arxiv.org/abs/2611.40424v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.961Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "af87c2ad345e5ac67ebe",
+    "arxivId": "2611.40422",
+    "version": "v1",
+    "title": "Nonparametric Continuous-Time Neural Hazard Estimation under Heterogeneous Cluster Specific Effects",
+    "authors": [
+      "Do Gyeong Han",
+      "Hyungrok Do"
+    ],
+    "primaryCategory": "stat.ME",
+    "categories": [
+      "stat.ME",
+      "cs.LG"
+    ],
+    "published": "2026-11-30T04:36:52Z",
+    "updated": "2026-11-30T04:36:52Z",
+    "summary": "In clustered survival data, the hazard depends on patient characteristics and on the cluster, such as the treating center, and differences between clusters can change over follow-up. Existing methods typically describe the cluster effect by a time-constant frailty or by a separate baseline hazard for each cluster. These approaches have two major limitations: i) a time-constant effect does not describe when the differences between clusters arise; ii) separate baseline hazards are imprecise in clusters with few events. We propose \\ourmethod, a continuous-time model in which shared neural networks describe how covariates and time relate to the hazard, and each cluster multiplies this hazard by a level and a temporal shape expressed in a shared learned dictionary. The cluster parameters are estimated by penalized profile likelihood without specifying a frailty distribution. We show that the profile estimating equations calibrate the fitted hazard within each cluster, and that the profiled cluster parameters absorb changes in the shared hazard with a shrinkage factor of empirical Bayes form. Through simulations, we compare \\ourmethod with pooled, cluster-separate, and frailty models when clusters differ in their temporal patterns and in their sizes. Finally, we apply \\ourmethod to a comparison of hospitals for COVID-19 admissions in Sao Paulo, Brazil, where the hospital factors describe the death hazard of each hospital relative to a typical hospital over the stay.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40422v1",
+    "absUrl": "https://arxiv.org/abs/2611.40422v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.962Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "7d5693d9c310e6595d8b",
+    "arxivId": "2611.40421",
+    "version": "v1",
+    "title": "BiArbiter: Anchored One-Pass Bidirectional Multimodal Scoring for Unified Routing, Verification, and Decision-Making",
+    "authors": [
+      "Haoyue Peng",
+      "Yuan Liu",
+      "Fanliang Hu",
+      "Lei Huang",
+      "Wenli Cai"
+    ],
+    "primaryCategory": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:36:46Z",
+    "updated": "2026-11-30T04:36:46Z",
+    "summary": "Knowledge-based pipelines rely on four coupled decision primitives--checker routing, candidate ranking, trajectory verification, and multimodal choice. Current systems either deploy fragmented specialists or invoke generative chain-of-thought judges with multi-second latency and poor score calibration, while naive fine-tuning causes parameter drift and erodes unseen-domain transfer. We propose BiArbiter-4B on hybrid-attention H2O-Lightning-4B, unmasking its eight full-attention layers for bidirectional one-pass scalar readout from two terminal vocabulary rows without autoregressive decoding. Four-stage zero-overlap low-rank adaptation with asymmetric negative gating and L2 parameter anchoring unifies all four primitives in one frozen 4B checkpoint, cutting squared weight drift by 30.6%. At 1,024 tokens, scoring takes 132.6 ms (40.4-80.1 times faster than same-backbone chain-of-thought judging) with native expected calibration error of 0.030-0.043 on routing, research verification, and visual choice. Across 11 benchmarks, it beats the frozen bidirectional base on RewardBench v1 (89.09%), RuVerBench AgenticCoding (65.77%), and InFoBench routing (0.8584 Macro-F1; -75.2% calls), matches base on RewardBench 2, reaches 88.45% on unseen MMBench TEST, resolves 74.47% of held-out SWE-agent issues (-48.4% rollouts), and transfers zero-shot to unseen visual domains with quantified boundaries.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40421v1",
+    "absUrl": "https://arxiv.org/abs/2611.40421v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.962Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "c126696a6fa5b67a77cb",
+    "arxivId": "2611.40418",
+    "version": "v1",
+    "title": "Towards Proactive Air Traffic Safety with Speech LLMs: Transcription, Attribute Tagging, and Readback Detection",
+    "authors": [
+      "Raymond Chung"
+    ],
+    "primaryCategory": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:34:30Z",
+    "updated": "2026-11-30T04:34:30Z",
+    "summary": "Air traffic communication (ATC) is a highly specialized domain where noisy acoustic conditions, rapid speech rates, and domain-specific terminology pose significant challenges for automatic speech recognition. We investigate the use of Speech Large Language Models (Speech LLMs) to address these challenges by combining accurate transcription with structured information extraction. We leverage publicly available ATC datasets and apply data augmentation together with metadata-enriched training, which improves multi-turn dialogue handling and reduces transcription errors. On the test set, our model achieved a word error rate of 16.70% and a role classification accuracy of 96.60%. Furthermore, we propose a system for extracting callsigns, commands, and values, enabling automated readback detection. Case studies show that the system can determine whether pilots correctly repeat critical instructions, thereby supporting safety monitoring. Taken together, these results demonstrate the potential of Speech LLMs to deliver reproducible transcription accuracy, reliable role attribution, and proactive safety monitoring in air traffic communication.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40418v1",
+    "absUrl": "https://arxiv.org/abs/2611.40418v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.963Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d34e2494f4e3ffee2e9e",
+    "arxivId": "2611.40416",
+    "version": "v1",
+    "title": "TAME: A Unified Acceptance Model for Self-Improvement Loops with Statistical Guarantees",
+    "authors": [
+      "Jihun Hamm",
+      "Yunbei Zhang"
+    ],
+    "primaryCategory": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:32:21Z",
+    "updated": "2026-11-30T04:32:21Z",
+    "summary": "Language-model systems can self-improve by rewriting their own answers, prompts or contexts from feedback, while a rule decides which rewrite is deployed. Existing loops differ in that rule, and few rules come with a guarantee about what they deploy. We present a unified model, TAME, that covers most of them: a {proposer} is any procedure, from one edit to a whole run of an optimizer, and an {acceptance rule} is the decision that replaces the deployed state. A rule is a setting of four components: a category-wise {T}olerance $η$, the {A}nchor that each category is compared with, a {M}argin on the average score, and the {E}valuation data. Each goal has its own guarantee, which holds for any proposer and for every state deployed during the loop. A margin above the estimation noise keeps the average from falling. The start anchor keeps every category within tolerance plus estimation error of its starting level, and the record anchor does the same for the best level reached; the commonly used incumbent anchor does neither, because losses accumulate. These guarantees require deciding on data the proposer has not seen, and their cost is fewer accepted updates. In simulation, with the conditions of the theorems enforced, no failure occurs and the loop still improves, at the cost of more evaluation data. With the smaller samples used in practice, in simulated loops and in an LLM prompt-editing loop on Reasoning Gym tasks, each missing component produces its expected failure. Without an anchor, a category was lost at some deployed state in 13 of 30 LLM runs while the average rose, never visibly at the final state; with the start or record anchor, in none of 30.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40416v1",
+    "absUrl": "https://arxiv.org/abs/2611.40416v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.963Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "ef3176875132b89e6dcd",
+    "arxivId": "2611.40413",
+    "version": "v1",
+    "title": "SieveVL: A Sub-Billion Dual-Granularity Evidence Reranker and Localizer for Multimodal Retrieval-Augmented Generation",
+    "authors": [
+      "Haoyue Peng",
+      "Yuan Liu",
+      "Fanliang Hu",
+      "Lei Huang",
+      "Wenli Cai"
+    ],
+    "primaryCategory": "cs.CV",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "published": "2026-11-30T04:30:07Z",
+    "updated": "2026-11-30T04:30:07Z",
+    "summary": "Multimodal retrieval-augmented generation (MRAG) degrades when coarse retrievers pass visually similar distractors, redundant pages, and unpruned forms to strong readers. Existing 2B-8B rerankers perform coarse ordering only without calibration, while visual citation frameworks restrict scope to documents or couple grounding to heavy autoregressive decoding. We propose SieveVL-0.8B, a unified 0.873B evidence sieve (23.68M trainable parameters across unfrozen visual.merger, language-model LoRA, a Yes-No-initialized support head, and a bilinear pointer head) that executes candidate reranking, intra-page region localization, and hierarchical six-strip pruning in decoupled, non-autoregressive forward passes before a frozen 27B reader. Trained under a six-stratum listwise-citation objective with stripped image titles, one frozen SieveVL-0.8B (Main) checkpoint reaches 58.98% 27B accuracy on MRAG-Bench (+1.85 pp over CLIP, 95% CI [+0.07, +3.67]; ahead of a 2.44 times larger ACL 2026 canonical selector and an 8B reranker in point accuracy at 1.51-3.13 times lower latency, reversing CLIP's no-gold distraction drop by +3.02 pp) and outperforms the 2B baseline on 5/6 metrics across all 374 Visual-RAG Section 5.1 pools (62.57% Hit@5; 19.09% Recall@10), cuts 50.9%-84.5% of reader visual tokens across XFUND, MP-DocVQA, and zero-shot English FUNSD given OCR/layout boxes (96.43% Band Hit@1; 0.0% wrong-field recovery), and attains 0.8755 ANLS and 81.83% isolated answer-page accuracy on the 5,019-question ICDAR RRC MP-DocVQA hidden test server (2026-11-26 snapshot, numerically placing #5). Furthermore, its null-anchored listwise calibration variant (Null-Cal) enables zero-tuning $τ=0$ abstention on MRAG-Bench (57.58% accuracy, -12.5% visual tokens) and reaches 0.8714 Top-2 ANLS on MP-DocVQA val.",
+    "pdfUrl": "https://arxiv.org/pdf/2611.40413v1",
+    "absUrl": "https://arxiv.org/abs/2611.40413v1",
+    "source": "arxiv",
+    "scrapedAt": "2026-12-01T05:17:22.964Z",
+    "actorVersion": "1.1"
+  }
+]

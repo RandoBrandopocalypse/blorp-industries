@@ -1,0 +1,179 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "company": {
+        "description": "company (string), as returned by the official source. Example: \"Abridge\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"Revenue Operations Manager, AI Tools\""
+      },
+      "department": {
+        "description": "department (string), as returned by the official source. Example: \"Commercial\""
+      },
+      "team": {
+        "description": "team (string), as returned by the official source. Example: \"RevOps\""
+      },
+      "location": {
+        "description": "location (string), as returned by the official source. Example: \"United States - Remote\""
+      },
+      "allLocations": {
+        "description": "allLocations (array), as returned by the official source. Example: [\"United States - Remote\", \"CHI Office\", \"SF Office\", \"NYC O\u2026"
+      },
+      "isRemote": {
+        "description": "isRemote (boolean), as returned by the official source. Example: true"
+      },
+      "workplaceType": {
+        "description": "workplaceType (string), as returned by the official source. Example: \"Hybrid\""
+      },
+      "employmentType": {
+        "description": "employmentType (string), as returned by the official source. Example: \"FullTime\""
+      },
+      "compensation": {
+        "description": "compensation (string), as returned by the official source. Example: \"$143,650 - $194,040\""
+      },
+      "salaryMinUsd": {
+        "description": "salaryMinUsd (number), as returned by the official source. Example: 143650"
+      },
+      "salaryMaxUsd": {
+        "description": "salaryMaxUsd (number), as returned by the official source. Example: 194040"
+      },
+      "salaryPeriod": {
+        "description": "salaryPeriod (string), as returned by the official source. Example: \"year\""
+      },
+      "salaryText": {
+        "description": "salaryText (string), as returned by the official source. Example: \"$143,650 - $194,040\""
+      },
+      "roleCategories": {
+        "description": "roleCategories (array), as returned by the official source. Example: [\"AI/ML\", \"Operations\"]"
+      },
+      "isRemoteUS": {
+        "description": "isRemoteUS (boolean), as returned by the official source. Example: true"
+      },
+      "url": {
+        "description": "url (string), as returned by the official source. Example: \"https://jobs.ashbyhq.com/Abridge/1bff8d14-d779-4e7b-9e11-01\u2026"
+      },
+      "applyUrl": {
+        "description": "applyUrl (string), as returned by the official source. Example: \"https://jobs.ashbyhq.com/Abridge/1bff8d14-d779-4e7b-9e11-01\u2026"
+      },
+      "publishedAt": {
+        "description": "publishedAt (string), as returned by the official source. Example: \"2026-11-25T02:57:16.722+00:00\""
+      },
+      "updatedAt": {
+        "description": "updatedAt (null), as returned by the official source. Example: null"
+      },
+      "firstSeenAt": {
+        "description": "firstSeenAt (string), as returned by the official source. Example: \"2026-11-26T06:37:22.518Z\""
+      },
+      "isNew": {
+        "description": "isNew (boolean), as returned by the official source. Example: true"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"ashby\""
+      },
+      "boardSlug": {
+        "description": "boardSlug (string), as returned by the official source. Example: \"abridge\""
+      },
+      "jobId": {
+        "description": "jobId (string), as returned by the official source. Example: \"1bff8d14-d779-4e7b-9e11-01a57e0979c4\""
+      },
+      "jobKey": {
+        "description": "jobKey (string), as returned by the official source. Example: \"ashby:abridge:1bff8d14-d779-4e7b-9e11-01a57e0979c4\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "New jobs",
+      "transformation": {
+        "fields": [
+          "company",
+          "title",
+          "roleCategories",
+          "location",
+          "isRemoteUS",
+          "salaryMinUsd",
+          "salaryMaxUsd",
+          "publishedAt",
+          "url",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Job link",
+            "format": "link"
+          },
+          "publishedAt": {
+            "format": "date"
+          },
+          "salaryMinUsd": {
+            "label": "Salary min (USD/yr)",
+            "format": "number"
+          },
+          "salaryMaxUsd": {
+            "label": "Salary max (USD/yr)",
+            "format": "number"
+          },
+          "isRemoteUS": {
+            "label": "Remote (US)",
+            "format": "boolean"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "company",
+          "title",
+          "department",
+          "team",
+          "location",
+          "allLocations",
+          "isRemote",
+          "workplaceType",
+          "employmentType",
+          "compensation",
+          "salaryMinUsd",
+          "salaryMaxUsd",
+          "salaryPeriod",
+          "salaryText",
+          "roleCategories",
+          "isRemoteUS",
+          "url",
+          "applyUrl",
+          "publishedAt",
+          "updatedAt",
+          "firstSeenAt",
+          "isNew",
+          "source",
+          "boardSlug",
+          "jobId",
+          "jobKey",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

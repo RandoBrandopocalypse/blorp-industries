@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "defillama-protocol-radar",
+  "title": "DeFiLlama Protocol Radar: TVL and Yield Pool Data",
+  "description": "Objective protocol TVL and yield-pool data from the official DeFiLlama public API. Filter by chain, category, minimum TVL, and keyword. Returns name, category, chains, TVL, 1-day and 7-day change, APY, and source URL. Official public API, no key. Not financial advice.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

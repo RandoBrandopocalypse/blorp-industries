@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-edgar-fundraising-radar",
+  "title": "SEC EDGAR Fundraising Radar: Form D Offerings and 8-K Filings",
+  "description": "Structured leads from official SEC EDGAR recent filings: new Form D (and D/A) private offerings and 8-K current reports. Company, CIK, form type, filing date, accession number, filing URL, and item summary. Official public Atom feeds, no key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

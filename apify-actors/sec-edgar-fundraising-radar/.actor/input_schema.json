@@ -1,0 +1,85 @@
+{
+  "title": "SEC EDGAR Fundraising Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "both",
+        "form_d",
+        "8k"
+      ],
+      "enumTitles": [
+        "Both (Form D + 8-K)",
+        "Form D / D-A offerings only",
+        "8-K current reports only"
+      ],
+      "description": "Default is both, so an empty input returns a balanced mix of recent Form D offerings and 8-K filings.",
+      "default": "both"
+    },
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Keep filings whose company name, CIK, form type, accession number, or item summary contains this text (case-insensitive). Leave empty for all.",
+      "default": ""
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 500,
+      "default": 50,
+      "description": "Caps the number of filings written to the dataset per run. In both mode the Actor splits this cap so Form D and 8-K both appear."
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 12000,
+      "description": "AbortController timeout for each official SEC EDGAR HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 60000,
+      "default": 14000,
+      "description": "Hard cap for the combined Form D + 8-K fetch so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "contactEmail": {
+      "title": "Your contact email for the source's fair-use policy (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "The source asks API clients to identify themselves. If set, this email is placed in the User-Agent header sent to the official API only. Not stored in the output."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

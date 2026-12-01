@@ -1,0 +1,186 @@
+{
+  "title": "US Federal Grants Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official Grants.gov Search API. Leave empty to list the latest matching opportunities (capped by Max results).",
+      "default": ""
+    },
+    "agency": {
+      "title": "Agency",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Agency code or name, e.g. NSF, HHS, HHS-NIH11, or National Institutes of Health. Parent departments (HHS, USDA, DOE) are matched across their sub-agencies. Leave empty for all agencies.",
+      "default": ""
+    },
+    "oppStatuses": {
+      "title": "Opportunity statuses",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "posted",
+          "forecasted",
+          "closed",
+          "archived"
+        ],
+        "enumTitles": [
+          "Posted (open now)",
+          "Forecasted",
+          "Closed",
+          "Archived"
+        ]
+      },
+      "description": "Which Grants.gov opportunity statuses to include. Defaults to posted (currently open) if you leave this empty.",
+      "default": [
+        "posted"
+      ]
+    },
+    "fundingCategories": {
+      "title": "Funding categories",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "AG",
+          "AR",
+          "BC",
+          "CD",
+          "CP",
+          "DPR",
+          "ED",
+          "ELT",
+          "EN",
+          "ENV",
+          "FN",
+          "HL",
+          "HO",
+          "HU",
+          "ISS",
+          "IIJ",
+          "LJL",
+          "NR",
+          "OZ",
+          "O",
+          "RT",
+          "RD",
+          "ST",
+          "T"
+        ],
+        "enumTitles": [
+          "Agriculture",
+          "Arts",
+          "Business and Commerce",
+          "Community Development",
+          "Consumer Protection",
+          "Disaster Prevention and Relief",
+          "Education",
+          "Employment, Labor and Training",
+          "Energy",
+          "Environment",
+          "Food and Nutrition",
+          "Health",
+          "Housing",
+          "Humanities",
+          "Income Security and Social Services",
+          "Infrastructure Investment and Jobs Act (IIJA)",
+          "Law, Justice and Legal Services",
+          "Natural Resources",
+          "Opportunity Zone Benefits",
+          "Other",
+          "Recreation and Tourism",
+          "Regional Development",
+          "Science and Technology and other Research and Development",
+          "Transportation"
+        ]
+      },
+      "description": "Keep opportunities in ANY of these official Grants.gov funding categories. Leave empty for all.",
+      "default": []
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps how many opportunities are returned (and charged) per run."
+    },
+    "enrichDetails": {
+      "title": "Enrich with official opportunity details",
+      "type": "boolean",
+      "description": "When on (default), the Actor also calls the official fetchOpportunity API so each record includes funding category, award floor/ceiling, a short summary, and the agency contact email.",
+      "default": true
+    },
+    "sortBy": {
+      "title": "Sort",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "openDate|desc",
+        "openDate|asc",
+        "closeDate|asc",
+        ""
+      ],
+      "enumTitles": [
+        "Newest open date first",
+        "Oldest open date first",
+        "Soonest close date first",
+        "Grants.gov default order"
+      ],
+      "description": "Passed to the official Search API as sortBy.",
+      "default": "openDate|desc"
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 10000,
+      "description": "AbortController timeout for each official Grants.gov HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 120000,
+      "default": 20000,
+      "description": "Hard cap for the whole search (and optional detail enrichment) so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "includeContactEmails": {
+      "title": "Include contact emails",
+      "type": "boolean",
+      "default": false,
+      "description": "Off by default. When on, contact emails that the source itself publishes are kept. Only turn on if you have a lawful basis to process them, and never use them for spam."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

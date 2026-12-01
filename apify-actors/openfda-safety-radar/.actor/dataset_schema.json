@@ -1,0 +1,137 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "recallNumber": {
+        "description": "recallNumber (string), as returned by the official source. Example: \"Z-0445-2027\""
+      },
+      "category": {
+        "description": "category (string), as returned by the official source. Example: \"device\""
+      },
+      "classification": {
+        "description": "classification (string), as returned by the official source. Example: \"Class II\""
+      },
+      "status": {
+        "description": "status (string), as returned by the official source. Example: \"Ongoing\""
+      },
+      "recallingFirm": {
+        "description": "recallingFirm (string), as returned by the official source. Example: \"IMRIS Imaging Inc\""
+      },
+      "productDescription": {
+        "description": "productDescription (string), as returned by the official source. Example: \"IMRIS Operating Suite InVision 1.5T Operating Suite, Model \u2026"
+      },
+      "reasonForRecall": {
+        "description": "reasonForRecall (string), as returned by the official source. Example: \"Operating suite contains TruSystem Surgical Tables which ar\u2026"
+      },
+      "distributionPattern": {
+        "description": "distributionPattern (string), as returned by the official source. Example: \"Distribution to US and China\""
+      },
+      "city": {
+        "description": "city (string), as returned by the official source. Example: \"Chaska\""
+      },
+      "state": {
+        "description": "state (string), as returned by the official source. Example: \"MN\""
+      },
+      "country": {
+        "description": "country (string), as returned by the official source. Example: \"United States\""
+      },
+      "reportDate": {
+        "description": "reportDate (string), as returned by the official source. Example: \"2026-11-18\""
+      },
+      "recallInitiationDate": {
+        "description": "recallInitiationDate (string), as returned by the official source. Example: \"2026-10-16\""
+      },
+      "eventId": {
+        "description": "eventId (string), as returned by the official source. Example: \"100216\""
+      },
+      "productType": {
+        "description": "productType (string), as returned by the official source. Example: \"Devices\""
+      },
+      "productQuantity": {
+        "description": "productQuantity (string), as returned by the official source. Example: \"3 units\""
+      },
+      "voluntaryMandated": {
+        "description": "voluntaryMandated (string), as returned by the official source. Example: \"Voluntary: Firm initiated\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"openfda\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "FDA recalls",
+      "transformation": {
+        "fields": [
+          "recallNumber",
+          "category",
+          "classification",
+          "status",
+          "recallingFirm",
+          "productDescription",
+          "reasonForRecall",
+          "distributionPattern",
+          "city",
+          "state",
+          "reportDate",
+          "recallInitiationDate",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "reportDate": {
+            "format": "date"
+          },
+          "recallInitiationDate": {
+            "format": "date"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "recallNumber",
+          "category",
+          "classification",
+          "status",
+          "recallingFirm",
+          "productDescription",
+          "reasonForRecall",
+          "distributionPattern",
+          "city",
+          "state",
+          "country",
+          "reportDate",
+          "recallInitiationDate",
+          "eventId",
+          "productType",
+          "productQuantity",
+          "voluntaryMandated",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

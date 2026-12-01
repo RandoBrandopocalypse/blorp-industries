@@ -1,0 +1,207 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "id": {
+        "description": "id (string), as returned by the official source. Example: \"inclusionai/lingsante-3.1-air-vl\""
+      },
+      "canonicalSlug": {
+        "description": "canonicalSlug (string), as returned by the official source. Example: \"inclusionai/lingsante-3.1-air-vl-20261126\""
+      },
+      "name": {
+        "description": "name (string), as returned by the official source. Example: \"inclusionAI: LingSante 3.1 Air VL\""
+      },
+      "provider": {
+        "description": "provider (string), as returned by the official source. Example: \"inclusionai\""
+      },
+      "description": {
+        "description": "description (string), as returned by the official source. Example: \"LingSante 3.1 Air VL is inclusionAI's medical vision-langua\u2026"
+      },
+      "createdAt": {
+        "description": "createdAt (string), as returned by the official source. Example: \"2026-11-26T15:01:24.000Z\""
+      },
+      "created": {
+        "description": "created (number), as returned by the official source. Example: 1795705284"
+      },
+      "contextLength": {
+        "description": "contextLength (number), as returned by the official source. Example: 131072"
+      },
+      "maxCompletionTokens": {
+        "description": "maxCompletionTokens (number), as returned by the official source. Example: 32768"
+      },
+      "inputPricePer1M": {
+        "description": "inputPricePer1M (number), as returned by the official source. Example: 0.06"
+      },
+      "outputPricePer1M": {
+        "description": "outputPricePer1M (number), as returned by the official source. Example: 0.18"
+      },
+      "cacheReadPricePer1M": {
+        "description": "cacheReadPricePer1M (number), as returned by the official source. Example: 0.012"
+      },
+      "cacheWritePricePer1M": {
+        "description": "cacheWritePricePer1M (null), as returned by the official source. Example: null"
+      },
+      "imagePricePer1M": {
+        "description": "imagePricePer1M (null), as returned by the official source. Example: null"
+      },
+      "imageOutputPricePer1M": {
+        "description": "imageOutputPricePer1M (null), as returned by the official source. Example: null"
+      },
+      "audioPricePer1M": {
+        "description": "audioPricePer1M (null), as returned by the official source. Example: null"
+      },
+      "audioOutputPricePer1M": {
+        "description": "audioOutputPricePer1M (null), as returned by the official source. Example: null"
+      },
+      "webSearchPriceUsd": {
+        "description": "webSearchPriceUsd (null), as returned by the official source. Example: null"
+      },
+      "isFree": {
+        "description": "isFree (boolean), as returned by the official source. Example: false"
+      },
+      "modality": {
+        "description": "modality (string), as returned by the official source. Example: \"text+image->text\""
+      },
+      "inputModalities": {
+        "description": "inputModalities (array), as returned by the official source. Example: [\"text\", \"image\"]"
+      },
+      "outputModalities": {
+        "description": "outputModalities (array), as returned by the official source. Example: [\"text\"]"
+      },
+      "supportsTools": {
+        "description": "supportsTools (boolean), as returned by the official source. Example: true"
+      },
+      "supportsReasoning": {
+        "description": "supportsReasoning (boolean), as returned by the official source. Example: true"
+      },
+      "isModerated": {
+        "description": "isModerated (boolean), as returned by the official source. Example: false"
+      },
+      "tokenizer": {
+        "description": "tokenizer (string), as returned by the official source. Example: \"Other\""
+      },
+      "supportedParameters": {
+        "description": "supportedParameters (array), as returned by the official source. Example: [\"frequency_penalty\", \"include_reasoning\", \"logit_bias\", \"ma\u2026"
+      },
+      "huggingFaceId": {
+        "description": "huggingFaceId (string), as returned by the official source. Example: \"inclusionAI/LingSante-3.1-air-VL\""
+      },
+      "knowledgeCutoff": {
+        "description": "knowledgeCutoff (null), as returned by the official source. Example: null"
+      },
+      "expirationDate": {
+        "description": "expirationDate (null), as returned by the official source. Example: null"
+      },
+      "openrouterUrl": {
+        "description": "openrouterUrl (string), as returned by the official source. Example: \"https://openrouter.ai/inclusionai/lingsante-3.1-air-vl\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"openrouter-models\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "LLM models",
+      "transformation": {
+        "fields": [
+          "name",
+          "id",
+          "provider",
+          "contextLength",
+          "inputPricePer1M",
+          "outputPricePer1M",
+          "isFree",
+          "supportsTools",
+          "inputModalities",
+          "createdAt",
+          "openrouterUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "inputPricePer1M": {
+            "label": "Input USD / 1M"
+          },
+          "outputPricePer1M": {
+            "label": "Output USD / 1M"
+          },
+          "isFree": {
+            "label": "Free",
+            "format": "boolean"
+          },
+          "supportsTools": {
+            "label": "Tools",
+            "format": "boolean"
+          },
+          "createdAt": {
+            "format": "date"
+          },
+          "openrouterUrl": {
+            "label": "OpenRouter",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "id",
+          "canonicalSlug",
+          "name",
+          "provider",
+          "description",
+          "createdAt",
+          "created",
+          "contextLength",
+          "maxCompletionTokens",
+          "inputPricePer1M",
+          "outputPricePer1M",
+          "cacheReadPricePer1M",
+          "cacheWritePricePer1M",
+          "imagePricePer1M",
+          "imageOutputPricePer1M",
+          "audioPricePer1M",
+          "audioOutputPricePer1M",
+          "webSearchPriceUsd",
+          "isFree",
+          "modality",
+          "inputModalities",
+          "outputModalities",
+          "supportsTools",
+          "supportsReasoning",
+          "isModerated",
+          "tokenizer",
+          "supportedParameters",
+          "huggingFaceId",
+          "knowledgeCutoff",
+          "expirationDate",
+          "openrouterUrl",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

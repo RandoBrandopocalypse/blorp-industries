@@ -1,0 +1,131 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "documentNumber": {
+        "description": "documentNumber (string), as returned by the official source. Example: \"2026-24236\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"Expeditious Enforcement of Capital Sentences and the Pursui\u2026"
+      },
+      "type": {
+        "description": "type (string), as returned by the official source. Example: \"Presidential Document\""
+      },
+      "typeCode": {
+        "description": "typeCode (string), as returned by the official source. Example: \"PRESDOCU\""
+      },
+      "agencies": {
+        "description": "agencies (array), as returned by the official source. Example: [\"Executive Office of the President\"]"
+      },
+      "agencySlugs": {
+        "description": "agencySlugs (array), as returned by the official source. Example: [\"executive-office-of-the-president\"]"
+      },
+      "publicationDate": {
+        "description": "publicationDate (string), as returned by the official source. Example: \"2026-11-27\""
+      },
+      "abstract": {
+        "description": "abstract (string), as returned by the official source. Example: \"\""
+      },
+      "significant": {
+        "description": "significant (boolean), as returned by the official source. Example: false"
+      },
+      "pdfUrl": {
+        "description": "pdfUrl (string), as returned by the official source. Example: \"https://www.govinfo.gov/content/pkg/FR-2026-11-27/pdf/2026-\u2026"
+      },
+      "htmlUrl": {
+        "description": "htmlUrl (string), as returned by the official source. Example: \"https://www.federalregister.gov/documents/2026/11/27/2026-2\u2026"
+      },
+      "citation": {
+        "description": "citation (string), as returned by the official source. Example: \"91 FR 76953\""
+      },
+      "action": {
+        "description": "action (string), as returned by the official source. Example: \"\""
+      },
+      "subtype": {
+        "description": "subtype (string), as returned by the official source. Example: \"Memorandum\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"federal-register\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Federal Register documents",
+      "transformation": {
+        "fields": [
+          "publicationDate",
+          "type",
+          "title",
+          "agencies",
+          "significant",
+          "citation",
+          "documentNumber",
+          "htmlUrl",
+          "pdfUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "significant": {
+            "label": "Significant",
+            "format": "boolean"
+          },
+          "publicationDate": {
+            "format": "date"
+          },
+          "htmlUrl": {
+            "label": "HTML",
+            "format": "link"
+          },
+          "pdfUrl": {
+            "label": "PDF",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "documentNumber",
+          "title",
+          "type",
+          "typeCode",
+          "agencies",
+          "agencySlugs",
+          "publicationDate",
+          "abstract",
+          "significant",
+          "pdfUrl",
+          "htmlUrl",
+          "citation",
+          "action",
+          "subtype",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

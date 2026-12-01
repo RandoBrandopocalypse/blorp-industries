@@ -1,0 +1,126 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "type": {
+        "description": "type (string), as returned by the official source. Example: \"form_d\""
+      },
+      "companyName": {
+        "description": "companyName (string), as returned by the official source. Example: \"ValueAct Japan International II, L.P.\""
+      },
+      "cik": {
+        "description": "cik (string), as returned by the official source. Example: \"0001951587\""
+      },
+      "formType": {
+        "description": "formType (string), as returned by the official source. Example: \"D/A\""
+      },
+      "filerRole": {
+        "description": "filerRole (string), as returned by the official source. Example: \"Filer\""
+      },
+      "filedAt": {
+        "description": "filedAt (string), as returned by the official source. Example: \"2026-11-25\""
+      },
+      "updatedAt": {
+        "description": "updatedAt (string), as returned by the official source. Example: \"2026-11-25T17:29:36-05:00\""
+      },
+      "accessionNumber": {
+        "description": "accessionNumber (string), as returned by the official source. Example: \"0001951587-26-000001\""
+      },
+      "filingUrl": {
+        "description": "filingUrl (string), as returned by the official source. Example: \"https://www.sec.gov/Archives/edgar/data/1951587/00019515872\u2026"
+      },
+      "companyUrl": {
+        "description": "companyUrl (string), as returned by the official source. Example: \"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&\u2026"
+      },
+      "summary": {
+        "description": "summary (string), as returned by the official source. Example: \"Filed: 2026-11-25 AccNo: 0001951587-26-000001 Size: 9 KB\\n\\\u2026"
+      },
+      "items": {
+        "description": "items (array), as returned by the official source. Example: [\"Item 3C: Investment Company Act Section 3(c)\", \"Item 3C.7:\u2026"
+      },
+      "itemCodes": {
+        "description": "itemCodes (array), as returned by the official source. Example: [\"3C\", \"3C.7\"]"
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"D/A - ValueAct Japan International II, L.P. (0001951587) (F\u2026"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"sec-edgar\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "SEC filings",
+      "transformation": {
+        "fields": [
+          "formType",
+          "companyName",
+          "cik",
+          "filedAt",
+          "accessionNumber",
+          "items",
+          "filingUrl",
+          "companyUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "filedAt": {
+            "format": "date"
+          },
+          "filingUrl": {
+            "label": "Filing",
+            "format": "link"
+          },
+          "companyUrl": {
+            "label": "Company",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "type",
+          "companyName",
+          "cik",
+          "formType",
+          "filerRole",
+          "filedAt",
+          "updatedAt",
+          "accessionNumber",
+          "filingUrl",
+          "companyUrl",
+          "summary",
+          "items",
+          "itemCodes",
+          "title",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "clinical-trials-radar",
+  "title": "ClinicalTrials.gov Recruiting Trials & Sponsor Lead Radar",
+  "description": "Recruiting clinical trials and sponsor leads from the official ClinicalTrials.gov v2 API. Filter by condition, intervention, sponsor, phase, country, and status (default recruiting). Records include NCT ID, sponsor class, enrollment, dates, sites, and a study URL. No API key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "HN Hiring & Show HN Lead Radar output",
+  "properties": {
+    "leads": {
+      "type": "string",
+      "title": "Structured leads",
+      "description": "One item per job comment or Show HN launch, with company/role/remote/apply fields or title/points/product URL/domain.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Thread metadata, fetch counts, filters, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

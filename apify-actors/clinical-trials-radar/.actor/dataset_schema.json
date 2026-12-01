@@ -1,0 +1,137 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "nctId": {
+        "description": "nctId (string), as returned by the official source. Example: \"NCT06417177\""
+      },
+      "briefTitle": {
+        "description": "briefTitle (string), as returned by the official source. Example: \"Impact of Early Aging and Menopause on the Vascular Respons\u2026"
+      },
+      "status": {
+        "description": "status (string), as returned by the official source. Example: \"RECRUITING\""
+      },
+      "phases": {
+        "description": "phases (array), as returned by the official source. Example: [\"EARLY_PHASE1\"]"
+      },
+      "leadSponsor": {
+        "description": "leadSponsor (string), as returned by the official source. Example: \"University of Missouri-Columbia\""
+      },
+      "sponsorClass": {
+        "description": "sponsorClass (string), as returned by the official source. Example: \"OTHER\""
+      },
+      "conditions": {
+        "description": "conditions (array), as returned by the official source. Example: [\"Aging\", \"Menopause\", \"Hypoxia\", \"Vasodilation\"]"
+      },
+      "interventions": {
+        "description": "interventions (array), as returned by the official source. Example: [\"Placebo\", \"Propranolol\", \"Gemtesa\"]"
+      },
+      "enrollmentCount": {
+        "description": "enrollmentCount (number), as returned by the official source. Example: 75"
+      },
+      "startDate": {
+        "description": "startDate (string), as returned by the official source. Example: \"2024-06-03\""
+      },
+      "completionDate": {
+        "description": "completionDate (string), as returned by the official source. Example: \"2027-07\""
+      },
+      "locationsCount": {
+        "description": "locationsCount (number), as returned by the official source. Example: 1"
+      },
+      "countries": {
+        "description": "countries (array), as returned by the official source. Example: [\"United States\"]"
+      },
+      "studyUrl": {
+        "description": "studyUrl (string), as returned by the official source. Example: \"https://clinicaltrials.gov/study/NCT06417177\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"clinicaltrials.gov\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Clinical trials",
+      "transformation": {
+        "fields": [
+          "nctId",
+          "briefTitle",
+          "status",
+          "phases",
+          "leadSponsor",
+          "sponsorClass",
+          "conditions",
+          "interventions",
+          "enrollmentCount",
+          "startDate",
+          "completionDate",
+          "locationsCount",
+          "countries",
+          "studyUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "studyUrl": {
+            "label": "ClinicalTrials.gov",
+            "format": "link"
+          },
+          "startDate": {
+            "format": "date"
+          },
+          "completionDate": {
+            "format": "date"
+          },
+          "enrollmentCount": {
+            "format": "number"
+          },
+          "locationsCount": {
+            "format": "number"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "nctId",
+          "briefTitle",
+          "status",
+          "phases",
+          "leadSponsor",
+          "sponsorClass",
+          "conditions",
+          "interventions",
+          "enrollmentCount",
+          "startDate",
+          "completionDate",
+          "locationsCount",
+          "countries",
+          "studyUrl",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Federal Register Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official Federal Register term search (title, abstract, and full text). Leave empty for all documents in the lookback window.",
+      "default": ""
+    },
+    "documentTypes": {
+      "title": "Document types",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "RULE",
+          "PRORULE",
+          "NOTICE",
+          "PRESDOCU"
+        ],
+        "enumTitles": [
+          "Rule",
+          "Proposed Rule",
+          "Notice",
+          "Presidential Document"
+        ]
+      },
+      "description": "Keep only these official document types. Leave empty for all four.",
+      "default": []
+    },
+    "agency": {
+      "title": "Agency",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Keep documents from this agency. Accepts an official slug (environmental-protection-agency) or a name/abbreviation (EPA, Food and Drug Administration). Leave empty for all agencies.",
+      "default": ""
+    },
+    "daysBack": {
+      "title": "Days back",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3650,
+      "description": "Only include documents whose official publication date is on or after today minus this many days. Default 7. 0 = no lower date bound (newest documents, still capped by Max results).",
+      "default": 7
+    },
+    "significantOnly": {
+      "title": "Significant rulemakings only",
+      "type": "boolean",
+      "description": "Keep only documents the Federal Register marks as significant (typically economically significant rules and proposed rules).",
+      "default": false
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps the number of documents written to the dataset per run."
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 12000,
+      "description": "AbortController timeout for each official Federal Register HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 60000,
+      "default": 14000,
+      "description": "Hard cap for the whole fetch so a hung page cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

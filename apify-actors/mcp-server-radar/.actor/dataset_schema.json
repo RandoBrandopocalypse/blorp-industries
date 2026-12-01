@@ -1,0 +1,177 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "serverKey": {
+        "description": "serverKey (string), as returned by the official source. Example: \"official-registry:ai.sidetrip.connect/github\""
+      },
+      "name": {
+        "description": "name (string), as returned by the official source. Example: \"ai.sidetrip.connect/github\""
+      },
+      "title": {
+        "description": "title (string), as returned by the official source. Example: \"Sidetrip GitHub\""
+      },
+      "description": {
+        "description": "description (string), as returned by the official source. Example: \"Read-only explorer for public GitHub repos, releases, issue\u2026"
+      },
+      "version": {
+        "description": "version (string), as returned by the official source. Example: \"1.0.0\""
+      },
+      "publisher": {
+        "description": "publisher (string), as returned by the official source. Example: \"ai.sidetrip.connect\""
+      },
+      "status": {
+        "description": "status (string), as returned by the official source. Example: \"active\""
+      },
+      "isLatest": {
+        "description": "isLatest (boolean), as returned by the official source. Example: true"
+      },
+      "publishedAt": {
+        "description": "publishedAt (string), as returned by the official source. Example: \"2026-11-26T02:50:10.61199Z\""
+      },
+      "updatedAt": {
+        "description": "updatedAt (string), as returned by the official source. Example: \"2026-11-26T02:50:10.61199Z\""
+      },
+      "statusChangedAt": {
+        "description": "statusChangedAt (string), as returned by the official source. Example: \"2026-11-26T02:50:10.61199Z\""
+      },
+      "websiteUrl": {
+        "description": "websiteUrl (string), as returned by the official source. Example: \"https://connect.sidetrip.ai/demos?utm_source=mcp-registry\""
+      },
+      "repositoryUrl": {
+        "description": "repositoryUrl (string), as returned by the official source. Example: \"\""
+      },
+      "repositorySource": {
+        "description": "repositorySource (string), as returned by the official source. Example: \"\""
+      },
+      "repositorySubfolder": {
+        "description": "repositorySubfolder (string), as returned by the official source. Example: \"\""
+      },
+      "registryUrl": {
+        "description": "registryUrl (string), as returned by the official source. Example: \"https://registry.modelcontextprotocol.io/v0/servers/ai.side\u2026"
+      },
+      "isRemote": {
+        "description": "isRemote (boolean), as returned by the official source. Example: true"
+      },
+      "isPackage": {
+        "description": "isPackage (boolean), as returned by the official source. Example: false"
+      },
+      "transports": {
+        "description": "transports (array), as returned by the official source. Example: [\"streamable-http\"]"
+      },
+      "remoteUrls": {
+        "description": "remoteUrls (array), as returned by the official source. Example: [\"https://demo-github.sidetrip.ai/mcp\"]"
+      },
+      "packages": {
+        "description": "packages (array), as returned by the official source. Example: []"
+      },
+      "installHint": {
+        "description": "installHint (string), as returned by the official source. Example: \"streamable-http: https://demo-github.sidetrip.ai/mcp\""
+      },
+      "icons": {
+        "description": "icons (array), as returned by the official source. Example: []"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"official-registry\""
+      },
+      "categories": {
+        "description": "categories (array), as returned by the official source. Example: [\"Git/DevTools\"]"
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "MCP servers",
+      "transformation": {
+        "fields": [
+          "title",
+          "name",
+          "publisher",
+          "categories",
+          "transports",
+          "status",
+          "updatedAt",
+          "websiteUrl",
+          "repositoryUrl",
+          "isRemote",
+          "isNew",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "websiteUrl": {
+            "label": "Website",
+            "format": "link"
+          },
+          "repositoryUrl": {
+            "label": "Repo",
+            "format": "link"
+          },
+          "updatedAt": {
+            "format": "date"
+          },
+          "isRemote": {
+            "label": "Remote",
+            "format": "boolean"
+          },
+          "isNew": {
+            "label": "New",
+            "format": "boolean"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "serverKey",
+          "name",
+          "title",
+          "description",
+          "version",
+          "publisher",
+          "status",
+          "isLatest",
+          "publishedAt",
+          "updatedAt",
+          "statusChangedAt",
+          "websiteUrl",
+          "repositoryUrl",
+          "repositorySource",
+          "repositorySubfolder",
+          "registryUrl",
+          "isRemote",
+          "isPackage",
+          "transports",
+          "remoteUrls",
+          "packages",
+          "installHint",
+          "icons",
+          "source",
+          "categories",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

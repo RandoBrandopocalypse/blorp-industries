@@ -1,0 +1,109 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "ecosystem": {
+        "description": "ecosystem (string), as returned by the official source. Example: \"npm\""
+      },
+      "name": {
+        "description": "name (string), as returned by the official source. Example: \"upp-platform-core\""
+      },
+      "version": {
+        "description": "version (string), as returned by the official source. Example: \"1.1.32\""
+      },
+      "description": {
+        "description": "description (string), as returned by the official source. Example: \"\u5de5\u6237\u5347\u7ea7\""
+      },
+      "publishedAt": {
+        "description": "publishedAt (string), as returned by the official source. Example: \"2026-11-26T09:00:20.693Z\""
+      },
+      "homepageUrl": {
+        "description": "homepageUrl (string), as returned by the official source. Example: \"\""
+      },
+      "repositoryUrl": {
+        "description": "repositoryUrl (string), as returned by the official source. Example: \"\""
+      },
+      "packageUrl": {
+        "description": "packageUrl (string), as returned by the official source. Example: \"https://www.npmjs.com/package/upp-platform-core\""
+      },
+      "license": {
+        "description": "license (string), as returned by the official source. Example: \"MIT\""
+      },
+      "watched": {
+        "description": "watched (boolean), as returned by the official source. Example: false"
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"npm\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Package releases",
+      "transformation": {
+        "fields": [
+          "ecosystem",
+          "name",
+          "version",
+          "publishedAt",
+          "description",
+          "packageUrl",
+          "homepageUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "publishedAt": {
+            "format": "date"
+          },
+          "packageUrl": {
+            "label": "Package",
+            "format": "link"
+          },
+          "homepageUrl": {
+            "label": "Homepage",
+            "format": "link"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "ecosystem",
+          "name",
+          "version",
+          "description",
+          "publishedAt",
+          "homepageUrl",
+          "repositoryUrl",
+          "packageUrl",
+          "license",
+          "watched",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

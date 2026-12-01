@@ -1,0 +1,128 @@
+{
+  "title": "openFDA Safety Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "category": {
+      "title": "Category",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "all",
+        "food",
+        "drug",
+        "device"
+      ],
+      "enumTitles": [
+        "All (food, drug, and device)",
+        "Food",
+        "Drug",
+        "Device"
+      ],
+      "description": "Which official openFDA enforcement endpoint(s) to query. \"all\" (default) searches food, drug, and device and merges the newest records.",
+      "default": "all"
+    },
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Full-text search across the official openFDA enforcement index (product, reason, firm, and other fields). Leave empty for the latest records.",
+      "default": ""
+    },
+    "classification": {
+      "title": "Classification",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "",
+        "Class I",
+        "Class II",
+        "Class III"
+      ],
+      "enumTitles": [
+        "Any classification",
+        "Class I (most serious)",
+        "Class II",
+        "Class III"
+      ],
+      "description": "FDA recall classification. Leave empty for all classes.",
+      "default": ""
+    },
+    "state": {
+      "title": "State",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Recalling-firm state as a USPS code or name (e.g. CA or California). Leave empty for all states.",
+      "default": ""
+    },
+    "status": {
+      "title": "Recall status",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "",
+        "Ongoing",
+        "Terminated",
+        "Completed",
+        "Pending"
+      ],
+      "enumTitles": [
+        "Any status",
+        "Ongoing",
+        "Terminated",
+        "Completed",
+        "Pending"
+      ],
+      "description": "openFDA enforcement status. Leave empty for all statuses.",
+      "default": ""
+    },
+    "maxResults": {
+      "title": "Max results",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 50,
+      "description": "Caps how many recall records are returned (and charged) per run. When category is \"all\", this cap applies after merging the three endpoint results."
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 10000,
+      "description": "AbortController timeout for each official openFDA HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 120000,
+      "default": 20000,
+      "description": "Hard cap for the whole search so a hung request cannot stall the run."
+    },
+    "onlyNewItems": {
+      "title": "Only new items since last run",
+      "type": "boolean",
+      "default": false,
+      "description": "Remember what earlier runs returned (in a named key-value store) and output only records not seen before. Great for scheduled alerts.",
+      "sectionCaption": "Scheduling & safety"
+    },
+    "stateKey": {
+      "title": "Memory profile name",
+      "type": "string",
+      "editor": "textfield",
+      "default": "default",
+      "description": "Separate \"already seen\" memory per profile. Use a different name for each schedule or filter set. Only used with \"Only new items\"."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

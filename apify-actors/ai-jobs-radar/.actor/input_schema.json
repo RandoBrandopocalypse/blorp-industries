@@ -1,0 +1,243 @@
+{
+  "title": "AI Jobs Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Companies (leave empty = all built-in verified AI boards)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Leave EMPTY to scan the built-in registry of 394 AI/tech company boards (each verified live). Or list your own boards, one per line: \"ats:slug|Display Name\" (greenhouse, lever, or ashby), e.g. \"greenhouse:xai|xAI\", \"ashby:openai|OpenAI\". A bare slug auto-detects the ATS.",
+      "prefill": [],
+      "default": []
+    },
+    "keywords": {
+      "title": "Keywords (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep jobs whose title, department, or team contains ANY of these. Short terms (3 letters or less, like \"ml\") match whole words only. Leave empty to keep all.",
+      "prefill": [
+        "engineer",
+        "research"
+      ],
+      "default": []
+    },
+    "roleCategories": {
+      "title": "Role categories (any)",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "AI/ML",
+          "Safety/Eval",
+          "Agent/Prompt Ops",
+          "Deployment/Solutions",
+          "Data/Training Ops",
+          "Engineering",
+          "Operations"
+        ]
+      },
+      "description": "Keep jobs in ANY of these categories (from the job title and department). Leave empty for all.",
+      "default": []
+    },
+    "remoteUS": {
+      "title": "Remote (US-eligible) only",
+      "type": "boolean",
+      "description": "Keep only remote jobs open to US-based people (US, a US state, North America, or worldwide/unspecified remote). If \"Location contains\" is also set, a job passes if it is remote-US OR matches the location.",
+      "default": false
+    },
+    "locationContains": {
+      "title": "Location contains (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep jobs whose location text contains any of these, e.g. \"Austin\", \"Texas\", \"TX\", \"New York\". Short codes like \"TX\" match whole words only.",
+      "default": []
+    },
+    "minSalaryUsd": {
+      "title": "Minimum salary (USD / year)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "0 = off. Uses the posted pay range (hourly pay is annualized at 2,080 h). Keeps a job if the top of its range is at least this much.",
+      "default": 0,
+      "maximum": 2000000
+    },
+    "includeJobsWithoutSalary": {
+      "title": "Keep jobs with no posted salary",
+      "type": "boolean",
+      "description": "Only used when Minimum salary is set.",
+      "default": false
+    },
+    "excludeKeywords": {
+      "title": "Exclude keywords (title)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Drop jobs whose title contains any of these, e.g. \"intern\", \"senior staff\".",
+      "default": []
+    },
+    "excludeCompanies": {
+      "title": "Exclude companies",
+      "type": "array",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [],
+      "description": "Optional. Skip any board or job whose company name or board slug contains one of these terms (case-insensitive). Empty by default."
+    },
+    "departments": {
+      "title": "Departments / teams (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep only jobs whose department or team contains one of these (Greenhouse departments, Lever/Ashby department and team).",
+      "default": []
+    },
+    "locations": {
+      "title": "Locations (v1 alias of \"Location contains\")",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Deprecated alias; merged into \"Location contains\".",
+      "default": []
+    },
+    "remoteOnly": {
+      "title": "Remote only",
+      "type": "boolean",
+      "description": "Keep only remote jobs. If Locations is also set, the remote job must match a location too.",
+      "default": false
+    },
+    "includeRemote": {
+      "title": "Always include remote jobs",
+      "type": "boolean",
+      "description": "When Locations is set, still keep remote jobs that don't match it.",
+      "default": true
+    },
+    "employmentTypes": {
+      "title": "Employment types (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "e.g. \"FullTime\", \"Full-time\", \"Contract\", \"Intern\". Jobs with no type listed are kept.",
+      "default": []
+    },
+    "postedWithinDays": {
+      "title": "Posted within (days)",
+      "type": "integer",
+      "description": "0 = no limit. Uses the board's published date.",
+      "minimum": 0,
+      "default": 0,
+      "maximum": 3650
+    },
+    "searchDescription": {
+      "title": "Also search job descriptions for keywords",
+      "type": "boolean",
+      "description": "Slower to read but finds more matches.",
+      "default": false
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "all",
+        "new"
+      ],
+      "enumTitles": [
+        "All matching jobs (snapshot)",
+        "Only NEW jobs since the last run (alerts)"
+      ],
+      "description": "\"all\" (default) returns every matching job, newest first. Pick \"new\" with a Schedule for alerts: each run then returns only jobs not seen by earlier runs with the same alert profile, so a repeat run can legitimately return 0-5 items.",
+      "default": "all"
+    },
+    "firstRunBehavior": {
+      "title": "First run",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "outputAll",
+        "baselineOnly"
+      ],
+      "enumTitles": [
+        "Output every matching job",
+        "Save a baseline only, output nothing"
+      ],
+      "description": "What the very first alert run does. baselineOnly keeps the first run cheap and quiet.",
+      "default": "outputAll"
+    },
+    "stateKey": {
+      "title": "Alert profile name",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Separate \"seen jobs\" memory per profile. Use a different name for each schedule or filter set.",
+      "default": "default"
+    },
+    "includeDescription": {
+      "title": "Include job description text",
+      "type": "boolean",
+      "default": false,
+      "description": "Adds a plain-text description to each result."
+    },
+    "descriptionMaxChars": {
+      "title": "Max description length",
+      "type": "integer",
+      "minimum": 200,
+      "maximum": 50000,
+      "default": 3000,
+      "description": "Characters kept when descriptions are included."
+    },
+    "maxResults": {
+      "title": "Max results per run",
+      "type": "integer",
+      "minimum": 1,
+      "default": 100,
+      "description": "Caps output (and cost) per run. 100 is a quick demo; raise it (up to 5,000) for a full snapshot.",
+      "maximum": 5000,
+      "prefill": 100
+    },
+    "webhookUrl": {
+      "title": "Webhook URL (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "POSTed only when there are new jobs. Works with Slack/Discord incoming webhooks, Zapier, Make, n8n.",
+      "default": ""
+    },
+    "webhookFormat": {
+      "title": "Webhook format",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "json",
+        "slack",
+        "discord"
+      ],
+      "enumTitles": [
+        "JSON (all fields)",
+        "Slack incoming webhook",
+        "Discord webhook"
+      ],
+      "default": "json",
+      "description": "Payload shape for the webhook: full JSON, or a short text digest for Slack or Discord."
+    },
+    "notifyEmail": {
+      "title": "Email alerts to (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Sends a plain-text digest via Apify's official send-mail Actor when there are new jobs.",
+      "default": ""
+    },
+    "maxConcurrency": {
+      "title": "Boards fetched in parallel",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16,
+      "default": 8,
+      "description": "Kept low to be polite to the job-board APIs."
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,21 @@
+# Internal handoff — do not push this file
+HANDOFF-STACK-KEEPER.md
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and Actor runtime data
+node_modules/
+storage/
+test-results/
+test-results-v2/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

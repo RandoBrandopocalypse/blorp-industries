@@ -1,0 +1,129 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "recordId": {
+        "description": "Stable ID for this record (hash of its source ID). Use it to dedupe across runs."
+      },
+      "id": {
+        "description": "id (string), as returned by the official source. Example: \"thinkingmachines/Inkling-2-Mini\""
+      },
+      "author": {
+        "description": "author (string), as returned by the official source. Example: \"thinkingmachines\""
+      },
+      "resourceType": {
+        "description": "resourceType (string), as returned by the official source. Example: \"models\""
+      },
+      "pipelineTag": {
+        "description": "pipelineTag (string), as returned by the official source. Example: \"image-text-to-text\""
+      },
+      "likes": {
+        "description": "likes (number), as returned by the official source. Example: 6184"
+      },
+      "downloads": {
+        "description": "downloads (number), as returned by the official source. Example: 96527"
+      },
+      "trendingScore": {
+        "description": "trendingScore (number), as returned by the official source. Example: 1385.5"
+      },
+      "license": {
+        "description": "license (string), as returned by the official source. Example: \"apache-2.0\""
+      },
+      "tags": {
+        "description": "tags (array), as returned by the official source. Example: [\"transformers\", \"safetensors\", \"inkling2_loop\", \"image-text\u2026"
+      },
+      "lastModified": {
+        "description": "lastModified (string), as returned by the official source. Example: \"2026-11-17T00:26:57.000Z\""
+      },
+      "createdAt": {
+        "description": "createdAt (string), as returned by the official source. Example: \"2026-11-17T00:26:57.000Z\""
+      },
+      "libraryName": {
+        "description": "libraryName (string), as returned by the official source. Example: \"transformers\""
+      },
+      "url": {
+        "description": "url (string), as returned by the official source. Example: \"https://huggingface.co/thinkingmachines/Inkling-2-Mini\""
+      },
+      "source": {
+        "description": "source (string), as returned by the official source. Example: \"huggingface\""
+      },
+      "scrapedAt": {
+        "description": "When this run wrote the record (ISO 8601, UTC)."
+      },
+      "actorVersion": {
+        "description": "Actor version that produced the record."
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Hub items",
+      "transformation": {
+        "fields": [
+          "id",
+          "author",
+          "resourceType",
+          "pipelineTag",
+          "likes",
+          "downloads",
+          "trendingScore",
+          "license",
+          "lastModified",
+          "url",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Hugging Face",
+            "format": "link"
+          },
+          "lastModified": {
+            "format": "date"
+          },
+          "likes": {
+            "format": "number"
+          },
+          "downloads": {
+            "format": "number"
+          },
+          "trendingScore": {
+            "format": "number"
+          }
+        }
+      }
+    },
+    "allFields": {
+      "title": "All fields",
+      "transformation": {
+        "fields": [
+          "recordId",
+          "id",
+          "author",
+          "resourceType",
+          "pipelineTag",
+          "likes",
+          "downloads",
+          "trendingScore",
+          "license",
+          "tags",
+          "lastModified",
+          "createdAt",
+          "libraryName",
+          "url",
+          "source",
+          "scrapedAt",
+          "actorVersion"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

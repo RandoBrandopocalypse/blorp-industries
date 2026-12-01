@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hugging Face Trending Radar output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Hub items",
+      "description": "One item per matching model, dataset, or Space.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Counts, timeouts, and filter settings for this run.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ai-jobs-radar",
+  "version": "2.2.0",
+  "description": "New-job alerts from public Greenhouse, Lever, and Ashby job boards (AI labs and startups by default).",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/unit.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.8.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

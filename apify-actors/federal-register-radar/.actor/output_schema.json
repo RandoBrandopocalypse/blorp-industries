@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Federal Register Radar output",
+  "properties": {
+    "documents": {
+      "type": "string",
+      "title": "Federal Register documents",
+      "description": "One item per matching document, with type, agencies, publication date, abstract, citation, and official HTML/PDF links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, lookback window, filters, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

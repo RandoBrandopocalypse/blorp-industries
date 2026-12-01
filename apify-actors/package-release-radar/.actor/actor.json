@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "package-release-radar",
+  "title": "Package Release Radar: npm, PyPI, and Crates.io New Versions",
+  "description": "Track new and recently updated packages from official npm, PyPI, and Crates.io public APIs. Filter by ecosystem, keyword, or a watchlist of package names. Returns name, version, description, publish date, and package URLs. Official public APIs, no key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

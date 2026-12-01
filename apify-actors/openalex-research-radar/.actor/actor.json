@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "openalex-research-radar",
+  "title": "OpenAlex Research Radar: Academic Works and Grant Funders",
+  "description": "Search scholarly works and grant funders from the official OpenAlex API. Filter by search, year, open access, and citation count. Returns title, DOI, authors, citations, funders, and OpenAlex links. Official public API, no key.",
+  "version": "1.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 256,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 1024,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

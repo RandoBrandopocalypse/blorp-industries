@@ -1,0 +1,249 @@
+{
+  "title": "MCP Server Radar input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "search": {
+      "title": "Search official registry (name contains)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official MCP Registry as a name substring. Must be at least 3 characters or it is ignored. Leave empty to scan the full catalog (capped by Max results and the source timeout).",
+      "default": ""
+    },
+    "keywords": {
+      "title": "Keywords (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep servers whose name, title, publisher, categories, or description contains ANY of these. Short terms (3 letters or less) match whole words only. Leave empty to keep all.",
+      "default": []
+    },
+    "excludeKeywords": {
+      "title": "Exclude keywords",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Drop servers whose name, title, or description contains any of these.",
+      "default": []
+    },
+    "categories": {
+      "title": "Categories (any)",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "Search/Web",
+          "Git/DevTools",
+          "Browser/Automation",
+          "Database/Data",
+          "Communication",
+          "Cloud/Infra",
+          "Payments/Commerce",
+          "Files/Storage",
+          "AI/LLM",
+          "Productivity",
+          "Security",
+          "Official/Reference"
+        ]
+      },
+      "description": "Keep servers in ANY of these rule-based categories (from the name, title, and description). Leave empty for all.",
+      "default": []
+    },
+    "transports": {
+      "title": "Transports (any)",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "streamable-http",
+          "sse",
+          "stdio"
+        ]
+      },
+      "description": "Keep servers that offer ANY of these MCP transports. Leave empty for all.",
+      "default": []
+    },
+    "deployment": {
+      "title": "Deployment",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "any",
+        "remote",
+        "package",
+        "remote+package"
+      ],
+      "enumTitles": [
+        "Any (remote or package)",
+        "Remote only (HTTP/SSE URL)",
+        "Package only (npm/PyPI/OCI)",
+        "Both a remote URL and a package"
+      ],
+      "description": "Filter by how the server is installed or connected.",
+      "default": "any"
+    },
+    "publishers": {
+      "title": "Publishers (any)",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Keep servers whose publisher (the part of the name before the slash, e.g. io.github.github) contains any of these.",
+      "default": []
+    },
+    "hasRepository": {
+      "title": "Must have a repository URL",
+      "type": "boolean",
+      "description": "Keep only servers that list a source repository.",
+      "default": false
+    },
+    "hasWebsite": {
+      "title": "Must have a website",
+      "type": "boolean",
+      "description": "Keep only servers that list a website URL.",
+      "default": false
+    },
+    "includeDeprecated": {
+      "title": "Include deprecated servers",
+      "type": "boolean",
+      "description": "By default only active servers are returned.",
+      "default": false
+    },
+    "includeDeleted": {
+      "title": "Include deleted servers",
+      "type": "boolean",
+      "description": "Usually leave off. The official API also includes deleted records automatically when an \"updated since\" filter is used; this switch keeps them in the output.",
+      "default": false
+    },
+    "updatedWithinDays": {
+      "title": "Updated within (days)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "0 = no limit. Uses the official registry's updatedAt timestamp.",
+      "default": 0,
+      "maximum": 3650
+    },
+    "publishedWithinDays": {
+      "title": "First published within (days)",
+      "type": "integer",
+      "minimum": 0,
+      "description": "0 = no limit. Uses the official registry's publishedAt timestamp.",
+      "default": 0,
+      "maximum": 3650
+    },
+    "updatedSince": {
+      "title": "Updated since (RFC3339, optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Passed to the official API as updated_since, e.g. 2026-11-01T00:00:00Z. In alert mode, after the first run, the Actor fills this in from the last run automatically.",
+      "default": ""
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "all",
+        "new"
+      ],
+      "enumTitles": [
+        "All matching servers (snapshot)",
+        "Only NEW servers since the last run (alerts)"
+      ],
+      "description": "\"all\" (default) returns matching servers, most recently updated first. Pick \"new\" with a Schedule for alerts: each run returns only servers not seen by earlier runs with the same alert profile, so a repeat run can legitimately return 0-5 items.",
+      "default": "all"
+    },
+    "includeUpdated": {
+      "title": "Also alert on updated servers",
+      "type": "boolean",
+      "description": "In \"new\" mode, also output servers whose official updatedAt is newer than last time you saw them (new versions). Off by default.",
+      "default": false
+    },
+    "firstRunBehavior": {
+      "title": "First run",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "outputAll",
+        "baselineOnly"
+      ],
+      "enumTitles": [
+        "Output every matching server",
+        "Save a baseline only, output nothing"
+      ],
+      "description": "What the very first alert run does. baselineOnly keeps the first run cheap and quiet.",
+      "default": "outputAll"
+    },
+    "stateKey": {
+      "title": "Alert profile name",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Separate \"seen servers\" memory per profile. Use a different name for each schedule or filter set.",
+      "default": "default"
+    },
+    "maxResults": {
+      "title": "Max results per run",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50000,
+      "default": 100,
+      "description": "Caps output (and cost) per run. 100 is a quick demo; the full catalog is 20,000+ servers.",
+      "prefill": 100
+    },
+    "requestTimeoutMs": {
+      "title": "Per-request timeout (ms)",
+      "type": "integer",
+      "minimum": 3000,
+      "maximum": 30000,
+      "default": 15000,
+      "description": "AbortController timeout for each official registry HTTP request."
+    },
+    "sourceTimeoutMs": {
+      "title": "Outer source timeout (ms)",
+      "type": "integer",
+      "minimum": 5000,
+      "maximum": 240000,
+      "default": 90000,
+      "description": "Hard cap for the whole official-registry crawl so a hung page cannot stall the run. Raise this only if you are pulling a very large snapshot."
+    },
+    "webhookUrl": {
+      "title": "Webhook URL (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "POSTed only when servers are output. Works with Slack/Discord incoming webhooks, Zapier, Make, n8n.",
+      "default": ""
+    },
+    "webhookFormat": {
+      "title": "Webhook format",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "json",
+        "slack",
+        "discord"
+      ],
+      "enumTitles": [
+        "JSON (all fields)",
+        "Slack incoming webhook",
+        "Discord webhook"
+      ],
+      "default": "json",
+      "description": "Payload shape for the webhook: full JSON, or a short text digest for Slack or Discord."
+    },
+    "notifyEmail": {
+      "title": "Email alerts to (optional)",
+      "type": "string",
+      "editor": "textfield",
+      "description": "Sends a plain-text digest via Apify's official send-mail Actor when servers are output.",
+      "default": ""
+    },
+    "maxRunSeconds": {
+      "title": "Max run time (seconds)",
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 3600,
+      "default": 300,
+      "unit": "seconds",
+      "description": "Hard stop. The run saves whatever it has collected and finishes cleanly when this limit is reached."
+    }
+  },
+  "required": []
+}

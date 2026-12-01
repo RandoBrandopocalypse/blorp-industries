@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-jobs-radar",
+  "title": "AI Jobs Radar: New AI & Tech Jobs from 390+ Company Boards",
+  "description": "New jobs from 390+ verified AI and tech company boards on Greenhouse, Lever and Ashby. Filter by remote-US, role, salary, location and keywords; only-new alerts to Slack, Discord, webhook or email. Public job-board APIs, no key.",
+  "version": "2.2",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultMemoryMbytes": 1024,
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 2048,
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

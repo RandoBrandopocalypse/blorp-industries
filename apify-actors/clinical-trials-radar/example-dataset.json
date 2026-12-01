@@ -1,0 +1,809 @@
+[
+  {
+    "recordId": "b7087bb709039e30fe16",
+    "nctId": "NCT07559006",
+    "briefTitle": "Effects of Hemiplegic Shoulder Pain on Upper Extremity Motor Function, Trunk Control, Fear of Falling, Mobility and Indepence in Activities of Daily Living in Patients With Stroke",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "Kutahya Health Sciences University",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Stroke"
+    ],
+    "interventions": [],
+    "enrollmentCount": 62,
+    "startDate": "2026-03-20",
+    "completionDate": "2026-12-30",
+    "locationsCount": 1,
+    "countries": [
+      "Turkey (Türkiye)"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07559006",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.114Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "723bbed1c1189cabdbee",
+    "nctId": "NCT00077909",
+    "briefTitle": "Study of Lung Proteins in Patients With Pneumonia",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "National Institutes of Health Clinical Center (CC)",
+    "sponsorClass": "NIH",
+    "conditions": [
+      "Pneumonia",
+      "Pulmonary Disease",
+      "Lung Disease"
+    ],
+    "interventions": [],
+    "enrollmentCount": 750,
+    "startDate": "2004-02-20",
+    "completionDate": "",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT00077909",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.119Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "cbb403c90a6d56cb18cf",
+    "nctId": "NCT07908316",
+    "briefTitle": "Comparing the Extent to Which Maridebart Cafraglutide is Made Available in the Body of Participants Living With Overweight or Obesity After Switching From Glucagon-like Peptide-1 Receptor Agonists (GLP-1RA)",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE1"
+    ],
+    "leadSponsor": "Amgen",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Obesity",
+      "Overweight"
+    ],
+    "interventions": [
+      "Maridebart cafraglutide"
+    ],
+    "enrollmentCount": 180,
+    "startDate": "2026-11-03",
+    "completionDate": "2028-02-15",
+    "locationsCount": 9,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07908316",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.120Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "4adc63f5c0d5499cd372",
+    "nctId": "NCT06854809",
+    "briefTitle": "Cognitive Functional Therapy Versus Exercises for Chronic Shoulder Pain",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "Universidade Federal de Sao Carlos",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Chronic Shoulder Pain"
+    ],
+    "interventions": [
+      "Cognitive functional therapy",
+      "Therapeutic exercise"
+    ],
+    "enrollmentCount": 148,
+    "startDate": "2025-10-01",
+    "completionDate": "2029-03",
+    "locationsCount": 1,
+    "countries": [
+      "Brazil"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT06854809",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.121Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "d03065ce82c1fcceb828",
+    "nctId": "NCT00006150",
+    "briefTitle": "Natural History, Management, and Genetics of the Hyperimmunoglobulin E Recurrent Infection Syndrome (HIES)",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "sponsorClass": "NIH",
+    "conditions": [
+      "Infections",
+      "Pneumonia",
+      "Immune System Diseases",
+      "STAT3 Transcription Factor",
+      "Job Syndrome"
+    ],
+    "interventions": [],
+    "enrollmentCount": 600,
+    "startDate": "2000-08-10",
+    "completionDate": "",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT00006150",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.121Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "0e0d7a4eb3e98e0f806f",
+    "nctId": "NCT07000838",
+    "briefTitle": "Efficacy of Corrective Rubber Insoles in Healthcare Professionals With Foot Overpronation",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "University of Milan",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Hyperpronation",
+      "Overpronation",
+      "Pes Planus"
+    ],
+    "interventions": [
+      "Medially wedged ortheses"
+    ],
+    "enrollmentCount": 52,
+    "startDate": "2025-05-09",
+    "completionDate": "2027-01-18",
+    "locationsCount": 1,
+    "countries": [
+      "Italy"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07000838",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.122Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "b1d7fe86d823c6e85d7e",
+    "nctId": "NCT07834385",
+    "briefTitle": "Mechanical Resistance Curves of the NTLC75 Linear Stapler During Barcelona Ileotransverse Anastomosis",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "University Hospital of Split",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Right Colon Cancer"
+    ],
+    "interventions": [
+      "Passive External NTLC75 Handle-Signal Recording"
+    ],
+    "enrollmentCount": 40,
+    "startDate": "2026-10-01",
+    "completionDate": "2028-01-29",
+    "locationsCount": 1,
+    "countries": [
+      "Croatia"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07834385",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.122Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "183556d11b8dff928e83",
+    "nctId": "NCT04473833",
+    "briefTitle": "Transvaginal Ultrasonography as a Screening Method for Ovarian Cancer",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "John R van Nagell",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Ovarian Cancer"
+    ],
+    "interventions": [
+      "Serial Transvaginal Ultrasonography"
+    ],
+    "enrollmentCount": 65000,
+    "startDate": "1988-12-19",
+    "completionDate": "2028-12-31",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT04473833",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.123Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "2f7280855de59416abf2",
+    "nctId": "NCT06785818",
+    "briefTitle": "Long-term Follow up Local Registry Study of Kymriah in South Korea",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "Novartis Pharmaceuticals",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "B-Cell Acute Lymphoblastic Leukemia, Diffuse Large B-Cell Lymphoma, Follicular Lymphoma"
+    ],
+    "interventions": [
+      "Tisagenlecleucel"
+    ],
+    "enrollmentCount": 500,
+    "startDate": "2025-03-12",
+    "completionDate": "2039-12-30",
+    "locationsCount": 21,
+    "countries": [
+      "South Korea"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT06785818",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.123Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "01ae351793d7138fc69c",
+    "nctId": "NCT03527420",
+    "briefTitle": "DNA Methylation and Vascular Function",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "University of Illinois Chicago",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Obesity",
+      "Vascular Dysfunction"
+    ],
+    "interventions": [
+      "Exercise training"
+    ],
+    "enrollmentCount": 80,
+    "startDate": "2019-10-11",
+    "completionDate": "2029-08-31",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT03527420",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.124Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "016f5f7c61c897df62bd",
+    "nctId": "NCT07444320",
+    "briefTitle": "Evaluation of Novel Waveforms Delivered Using the FARAPULSE™ PFA System",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "Boston Scientific Corporation",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Paroxysmal Atrial Fibrillation",
+      "Persistent Atrial Fibrillation"
+    ],
+    "interventions": [
+      "FARAPULSE™ Pulsed Field Ablation (PFA) System"
+    ],
+    "enrollmentCount": 200,
+    "startDate": "2026-02-12",
+    "completionDate": "2028-02",
+    "locationsCount": 4,
+    "countries": [
+      "Croatia",
+      "Czechia",
+      "Hong Kong",
+      "Taiwan"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07444320",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.125Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "b5de5c9238f6294b323d",
+    "nctId": "NCT07225868",
+    "briefTitle": "Prepare the Mind: Can Coaching in Goal-directed Behaviour Increase the Success of Cognitive Rehabilitation in People With MS?",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "Universiteit Leiden",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Multiple Sclerosis"
+    ],
+    "interventions": [
+      "Conscientiousness Coaching Before Cognitive Rehabilitation",
+      "Sham Intervention Before Cognitive Rehabilitation"
+    ],
+    "enrollmentCount": 126,
+    "startDate": "2025-12-11",
+    "completionDate": "2028-12-31",
+    "locationsCount": 3,
+    "countries": [
+      "United States",
+      "Netherlands",
+      "Switzerland"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07225868",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.125Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "fdd3a08439de4ca939a2",
+    "nctId": "NCT06380751",
+    "briefTitle": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced Breast Cancer",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE3"
+    ],
+    "leadSponsor": "AstraZeneca",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Advanced Breast Cancer"
+    ],
+    "interventions": [
+      "Saruparib (AZD5305)",
+      "Camizestrant",
+      "Abemaciclib",
+      "Ribociclib",
+      "Palbociclib",
+      "Fulvestrant",
+      "Letrozole",
+      "Anastrozole",
+      "Exemestane"
+    ],
+    "enrollmentCount": 788,
+    "startDate": "2024-08-01",
+    "completionDate": "2031-12-30",
+    "locationsCount": 306,
+    "countries": [
+      "United States",
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "China",
+      "Czechia",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Malaysia",
+      "Peru",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "United Kingdom"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT06380751",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.127Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "9ceac71bcbf4e283ca3d",
+    "nctId": "NCT07365566",
+    "briefTitle": "Pain Assessment in Patients With Idiopathic Rapid Eye Movement (REM) Sleep Behaviour Disorder",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "University Hospital, Toulouse",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "REM Sleep Behavior Disorder (iRBD)",
+      "Narcolepsy Type 1"
+    ],
+    "interventions": [
+      "Thermo test pain",
+      "Pain questionnaires",
+      "No motors symptoms evaluations"
+    ],
+    "enrollmentCount": 24,
+    "startDate": "2026-02-24",
+    "completionDate": "2028-02-24",
+    "locationsCount": 1,
+    "countries": [
+      "France"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07365566",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.128Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "48865c031cd9affed76c",
+    "nctId": "NCT01109394",
+    "briefTitle": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "National Cancer Institute (NCI)",
+    "sponsorClass": "NIH",
+    "conditions": [
+      "Sarcoma",
+      "Endocrine Tumors",
+      "Neuroblastoma",
+      "Retinoblastoma",
+      "Renal Cancer"
+    ],
+    "interventions": [],
+    "enrollmentCount": 6035,
+    "startDate": "2010-04-21",
+    "completionDate": "",
+    "locationsCount": 5,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT01109394",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.128Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "18f7a0cafcad789dba87",
+    "nctId": "NCT04609072",
+    "briefTitle": "Connect for Cancer Prevention Study (Connect)",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "National Cancer Institute (NCI)",
+    "sponsorClass": "NIH",
+    "conditions": [
+      "Cancer",
+      "General Research Use"
+    ],
+    "interventions": [],
+    "enrollmentCount": 200000,
+    "startDate": "2021-07-26",
+    "completionDate": "2070-12-31",
+    "locationsCount": 10,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT04609072",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.129Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "5736a7d57e89a9c9b57e",
+    "nctId": "NCT03948971",
+    "briefTitle": "Prospective Measurement of Normal Venous Sinus Pressures",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "Wake Forest University Health Sciences",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Intracranial Venous Pressures"
+    ],
+    "interventions": [
+      "Venogram"
+    ],
+    "enrollmentCount": 10,
+    "startDate": "2020-01-13",
+    "completionDate": "2027-05",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT03948971",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.129Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "f4773b8cf11daed65a72",
+    "nctId": "NCT07437963",
+    "briefTitle": "Testing the Addition of Iberdomide to Therapy in People With Neuroblastoma That Has Come Back, Not Responded to Treatment, or Gotten Worse",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "leadSponsor": "National Cancer Institute (NCI)",
+    "sponsorClass": "NIH",
+    "conditions": [
+      "Recurrent Ganglioneuroblastoma",
+      "Recurrent Neuroblastoma",
+      "Refractory Ganglioneuroblastoma",
+      "Refractory Neuroblastoma"
+    ],
+    "interventions": [
+      "Bone Marrow Aspiration",
+      "Bone Marrow Biopsy",
+      "Computed Tomography",
+      "Cyclophosphamide",
+      "Dinutuximab",
+      "Echocardiography Test",
+      "FDG-Positron Emission Tomography",
+      "Iberdomide",
+      "Magnetic Resonance Imaging",
+      "Multigated Acquisition Scan",
+      "Nuclear Radiology Imaging Procedure",
+      "Sargramostim",
+      "Topotecan"
+    ],
+    "enrollmentCount": 76,
+    "startDate": "2027-06-25",
+    "completionDate": "2029-09-30",
+    "locationsCount": 9,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07437963",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.130Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "69cdc41b9210d37b8567",
+    "nctId": "NCT06780098",
+    "briefTitle": "Substudy 01I: A Study of Investigational Agents in Participants With Previously Treated Stage IV Squamous Non-small Cell Lung Cancer (NSCLC) (MK-3475-01I/KEYMAKER-U01I)",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE2"
+    ],
+    "leadSponsor": "Merck Sharp & Dohme LLC",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Lung Neoplasm"
+    ],
+    "interventions": [
+      "R-DXD",
+      "I-DXD",
+      "Docetaxel",
+      "Rescue Medications",
+      "Rescue Medication"
+    ],
+    "enrollmentCount": 144,
+    "startDate": "2025-05-28",
+    "completionDate": "2032-03-02",
+    "locationsCount": 46,
+    "countries": [
+      "United States",
+      "Chile",
+      "China",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Poland",
+      "Spain",
+      "Turkey (Türkiye)"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT06780098",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.130Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "db0a0e9f0d4454b0ba27",
+    "nctId": "NCT00992901",
+    "briefTitle": "Role of Neural and Hormonal Regulation Factors on Insulin Secretion After Gastric Bypass Surgery",
+    "status": "RECRUITING",
+    "phases": [
+      "EARLY_PHASE1"
+    ],
+    "leadSponsor": "The University of Texas Health Science Center at San Antonio",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Post Bariatricsurgery",
+      "Hypoglycemia"
+    ],
+    "interventions": [
+      "Exendin-(9-39)",
+      "Atropine",
+      "GLP-1 and GIP"
+    ],
+    "enrollmentCount": 160,
+    "startDate": "2009-10",
+    "completionDate": "2029-08-15",
+    "locationsCount": 2,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT00992901",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.131Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "44d87e8a9e89441d1deb",
+    "nctId": "NCT07059793",
+    "briefTitle": "MITRIS China Post Market Clinical Follow-up (PMCF) Study",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "Edwards Lifesciences",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Mitral Valve Replacement"
+    ],
+    "interventions": [
+      "MITRIS RESILIA Mitral Valve"
+    ],
+    "enrollmentCount": 250,
+    "startDate": "2025-07-08",
+    "completionDate": "2038-12",
+    "locationsCount": 13,
+    "countries": [
+      "China"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07059793",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.132Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "03df892c3cb9d2ee5a98",
+    "nctId": "NCT05961800",
+    "briefTitle": "Offset Mechanisms in Evaluation of Lumbar Medial Branch Blocks",
+    "status": "RECRUITING",
+    "phases": [
+      "NA"
+    ],
+    "leadSponsor": "University of Pittsburgh",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Pain, Chronic",
+      "Facet Joint Pain",
+      "Pain, Procedural",
+      "Analgesia"
+    ],
+    "interventions": [
+      "Cutaneous Probe",
+      "Quantitative Sensory Testing",
+      "Computer Tasks"
+    ],
+    "enrollmentCount": 40,
+    "startDate": "2023-07-05",
+    "completionDate": "2028-06",
+    "locationsCount": 1,
+    "countries": [
+      "United States"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT05961800",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.132Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "4d221c086087a110b780",
+    "nctId": "NCT06469944",
+    "briefTitle": "Substudy 06C: A Study of Investigational Agents With Pembrolizumab (MK-3475) and Chemotherapy in Participants With First-Line Locally Advanced Unresectable/Metastatic Gastroesophageal Adenocarcinoma (MK-3475-06C/KEYMAKER-U06)",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE1",
+      "PHASE2"
+    ],
+    "leadSponsor": "Merck Sharp & Dohme LLC",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Gastroesophageal Junction",
+      "Gastroesophageal Adenocarcinoma",
+      "Esophageal Neoplasms",
+      "Esophageal Cancer"
+    ],
+    "interventions": [
+      "Pembrolizumab",
+      "Sacituzumab Tirumotecan (sac-TMT)",
+      "Capecitabine",
+      "Leucovorin",
+      "Levoleucovorin",
+      "5-Fluorouracil (5-FU)",
+      "Oxaliplatin",
+      "Patritumab Deruxtecan"
+    ],
+    "enrollmentCount": 160,
+    "startDate": "2024-09-20",
+    "completionDate": "2029-09-12",
+    "locationsCount": 50,
+    "countries": [
+      "United States",
+      "Brazil",
+      "Chile",
+      "China",
+      "France",
+      "Germany",
+      "Italy",
+      "Norway",
+      "South Korea",
+      "Switzerland",
+      "Taiwan",
+      "Thailand"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT06469944",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.132Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "9c15af2d64c48866e645",
+    "nctId": "NCT07337343",
+    "briefTitle": "Co-Development and Validation of Colonic Symptom Pictograms for Young People",
+    "status": "RECRUITING",
+    "phases": [],
+    "leadSponsor": "University of Auckland, New Zealand",
+    "sponsorClass": "OTHER",
+    "conditions": [
+      "Constipation - Functional",
+      "Abdominal Pain (AP)",
+      "Nausea and Vomitting",
+      "Bloating",
+      "Flatulence",
+      "IBS, Constipation Predominant"
+    ],
+    "interventions": [
+      "Pictogram comprehension and validation"
+    ],
+    "enrollmentCount": 120,
+    "startDate": "2026-01-01",
+    "completionDate": "2027-12-01",
+    "locationsCount": 1,
+    "countries": [
+      "New Zealand"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07337343",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.133Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "2d5f58a2972049cdacb5",
+    "nctId": "NCT07325292",
+    "briefTitle": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
+    "status": "RECRUITING",
+    "phases": [
+      "PHASE3"
+    ],
+    "leadSponsor": "Sanofi",
+    "sponsorClass": "INDUSTRY",
+    "conditions": [
+      "Multiple Sclerosis"
+    ],
+    "interventions": [
+      "Frexalimab",
+      "Frexalimab",
+      "MRI contrast-enhancing preparations"
+    ],
+    "enrollmentCount": 160,
+    "startDate": "2026-01-14",
+    "completionDate": "2028-11-30",
+    "locationsCount": 68,
+    "countries": [
+      "United States",
+      "Belgium",
+      "Brazil",
+      "China",
+      "Italy",
+      "Japan",
+      "Spain"
+    ],
+    "studyUrl": "https://clinicaltrials.gov/study/NCT07325292",
+    "source": "clinicaltrials.gov",
+    "scrapedAt": "2026-12-01T05:17:22.133Z",
+    "actorVersion": "1.1"
+  }
+]

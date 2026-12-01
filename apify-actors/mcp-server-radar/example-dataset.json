@@ -1,0 +1,956 @@
+[
+  {
+    "recordId": "4438801ebcb2cba5b5a3",
+    "name": "ai.ripae/local-mcp",
+    "title": "Ripae local signer",
+    "description": "Sign Ripae confirms with your agent's own key, kept on your machine.",
+    "version": "0.1.0",
+    "publisher": "ai.ripae",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T05:12:49.273177Z",
+    "updatedAt": "2026-12-01T05:12:49.273177Z",
+    "websiteUrl": "https://ripae.ai/developers",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.ripae%2Flocal-mcp/versions/0.1.0",
+    "isRemote": false,
+    "isPackage": true,
+    "transports": [
+      "stdio"
+    ],
+    "remoteUrls": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@ripae/local-mcp",
+        "version": "0.1.0",
+        "transportType": "stdio",
+        "runtimeHint": "npx",
+        "registryBaseUrl": ""
+      }
+    ],
+    "installHint": "npx -y @ripae/local-mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.ripae/local-mcp",
+    "scrapedAt": "2026-12-01T05:17:27.121Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "dafb5c3408ec14e92016",
+    "name": "app.cometpost/cometpost",
+    "title": "cometpost",
+    "description": "Your AI assistant drafts and schedules posts for Threads, Instagram and YouTube, plus TikTok drafts.",
+    "version": "1.0.0",
+    "publisher": "app.cometpost",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T05:12:48.671835Z",
+    "updatedAt": "2026-12-01T05:12:48.671835Z",
+    "websiteUrl": "",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.cometpost%2Fcometpost/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://mcp.cometpost.app/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://mcp.cometpost.app/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.cometpost/cometpost",
+    "scrapedAt": "2026-12-01T05:17:27.126Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "cd453ff289249a0b4af4",
+    "name": "ai.shuut/shuut",
+    "title": "shuut",
+    "description": "Image, video, voice, music and caption generation and editing with GPT Image, Seedance, Kling, Veo",
+    "version": "1.1.25",
+    "publisher": "ai.shuut",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T05:04:07.416313Z",
+    "updatedAt": "2026-12-01T05:04:07.416313Z",
+    "websiteUrl": "https://shuut.ai/mcp",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.shuut%2Fshuut/versions/1.1.25",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://shuut.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://shuut.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.shuut/shuut",
+    "scrapedAt": "2026-12-01T05:17:27.126Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "fff0135dd5790b4ba69f",
+    "name": "ai.allgasnobrakes/agnb",
+    "title": "All Gas No Brakes",
+    "description": "Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.",
+    "version": "2.25.0",
+    "publisher": "ai.allgasnobrakes",
+    "categories": [
+      "Productivity",
+      "Security"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T04:54:35.143208Z",
+    "updatedAt": "2026-12-01T04:54:35.143208Z",
+    "websiteUrl": "https://www.allgasnobrakes.ai",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.allgasnobrakes%2Fagnb/versions/2.25.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://mcp.allgasnobrakes.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://mcp.allgasnobrakes.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.allgasnobrakes/agnb",
+    "scrapedAt": "2026-12-01T05:17:27.127Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "c35ead0d04db51b9bd8f",
+    "name": "ai.aquex/reasonbook",
+    "title": "Reasonbook",
+    "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
+    "version": "4.15.0",
+    "publisher": "ai.aquex",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T04:14:42.146583Z",
+    "updatedAt": "2026-12-01T04:14:42.146583Z",
+    "websiteUrl": "",
+    "repositoryUrl": "https://github.com/kneelinghorse/reasonbook",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.aquex%2Freasonbook/versions/4.15.0",
+    "isRemote": false,
+    "isPackage": true,
+    "transports": [
+      "stdio"
+    ],
+    "remoteUrls": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@aquex/reasonbook",
+        "version": "4.15.0",
+        "transportType": "stdio",
+        "runtimeHint": "",
+        "registryBaseUrl": ""
+      }
+    ],
+    "installHint": "npx -y @aquex/reasonbook",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.aquex/reasonbook",
+    "scrapedAt": "2026-12-01T05:17:27.128Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "a2fe01ee58b614975462",
+    "name": "ai.cloudswap/cloudswap",
+    "title": "CloudSwap",
+    "description": "Finds the cheapest cloud for a stateless CPU or GPU job across AWS, Vast.ai, RunPod and more.",
+    "version": "0.1.0",
+    "publisher": "ai.cloudswap",
+    "categories": [
+      "Cloud/Infra"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T04:02:45.694885Z",
+    "updatedAt": "2026-12-01T04:02:45.694885Z",
+    "websiteUrl": "https://cloudswap.ai",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.cloudswap%2Fcloudswap/versions/0.1.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://cloudswap.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://cloudswap.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.cloudswap/cloudswap",
+    "scrapedAt": "2026-12-01T05:17:27.129Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "72bb199cf9d0418b1dbc",
+    "name": "app.devglow/devglow",
+    "title": "devglow",
+    "description": "Start, stop, and inspect local dev servers in a desktop app instead of the agent's session.",
+    "version": "1.8.0",
+    "publisher": "app.devglow",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:55:52.736706Z",
+    "updatedAt": "2026-12-01T03:55:52.736706Z",
+    "websiteUrl": "https://devglow.app/devglow",
+    "repositoryUrl": "https://github.com/aesopfrom0/devglow-releases",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.devglow%2Fdevglow/versions/1.8.0",
+    "isRemote": false,
+    "isPackage": true,
+    "transports": [
+      "stdio"
+    ],
+    "remoteUrls": [],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "devglow-mcp",
+        "version": "1.8.0",
+        "transportType": "stdio",
+        "runtimeHint": "",
+        "registryBaseUrl": ""
+      }
+    ],
+    "installHint": "npx -y devglow-mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.devglow/devglow",
+    "scrapedAt": "2026-12-01T05:17:27.129Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "4e44196887f6f33a0e03",
+    "name": "app.omnifire/omnifire",
+    "title": "OmniFire",
+    "description": "Draft, schedule and publish social media posts, reply to comments and reviews, and track results.",
+    "version": "1.0.0",
+    "publisher": "app.omnifire",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:49:16.504584Z",
+    "updatedAt": "2026-12-01T03:49:16.504584Z",
+    "websiteUrl": "https://www.omnifire.app/features/ai-connections/",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.omnifire%2Fomnifire/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://mcp.omnifire.app/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://mcp.omnifire.app/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.omnifire/omnifire",
+    "scrapedAt": "2026-12-01T05:17:27.130Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "ad466769ee378406769e",
+    "name": "ai.rystic/rystic",
+    "title": "Rystic",
+    "description": "Start, seed, clock, inspect and diff Rystic API simulators from your agent.",
+    "version": "0.0.118",
+    "publisher": "ai.rystic",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:44:45.60667Z",
+    "updatedAt": "2026-12-01T03:44:45.60667Z",
+    "websiteUrl": "https://www.rystic.ai/mcp",
+    "repositoryUrl": "https://github.com/Rystic-Inc/rystic",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.rystic%2Frystic/versions/0.0.118",
+    "isRemote": false,
+    "isPackage": true,
+    "transports": [
+      "stdio"
+    ],
+    "remoteUrls": [],
+    "packages": [
+      {
+        "registryType": "mcpb",
+        "identifier": "https://github.com/Rystic-Inc/rystic/releases/download/v0.0.118/rystic-mcp_0.0.118.mcpb",
+        "version": "",
+        "transportType": "stdio",
+        "runtimeHint": "",
+        "registryBaseUrl": ""
+      }
+    ],
+    "installHint": "mcpb:https://github.com/Rystic-Inc/rystic/releases/download/v0.0.118/rystic-mcp_0.0.118.mcpb",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.rystic/rystic",
+    "scrapedAt": "2026-12-01T05:17:27.131Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "eacb62c3aafaeaa498c4",
+    "name": "ai.bankrolled/agent-hub",
+    "title": "Bankrolled.ai Agent Hub",
+    "description": "Free, sourced money limits (US/UK/CA/AU/NZ) and dated UK/US remittance snapshots. No key.",
+    "version": "1.6.0",
+    "publisher": "ai.bankrolled",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:32:19.577525Z",
+    "updatedAt": "2026-12-01T03:32:19.577525Z",
+    "websiteUrl": "https://bankrolled.ai/",
+    "repositoryUrl": "https://github.com/Bankrolled/bankrolled-ai-mcp",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.bankrolled%2Fagent-hub/versions/1.6.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://bankrolled.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://bankrolled.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.bankrolled/agent-hub",
+    "scrapedAt": "2026-12-01T05:17:27.132Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "282f12fe22efe8b2644a",
+    "name": "ai.akinly/builders-post",
+    "title": "Akinly for builders (sharing)",
+    "description": "Share a short gotcha note from a coding session, with your OK. Needs an Akinly sign-in.",
+    "version": "1.0.0",
+    "publisher": "ai.akinly",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:12:41.667578Z",
+    "updatedAt": "2026-12-01T03:12:41.667578Z",
+    "websiteUrl": "https://akinly.ai/builders",
+    "repositoryUrl": "https://github.com/pdkane/akinly-builders",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.akinly%2Fbuilders-post/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://akinly.ai/api/mcp/builders/post"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://akinly.ai/api/mcp/builders/post",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.akinly/builders-post",
+    "scrapedAt": "2026-12-01T05:17:27.132Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "93b2af05e1afe8d3b3bb",
+    "name": "ai.akinly/builders",
+    "title": "Akinly for builders",
+    "description": "Firsthand gotchas from developers' coding sessions, by stack. Read only, no account.",
+    "version": "1.0.0",
+    "publisher": "ai.akinly",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T03:12:41.500771Z",
+    "updatedAt": "2026-12-01T03:12:41.500771Z",
+    "websiteUrl": "https://akinly.ai/builders",
+    "repositoryUrl": "https://github.com/pdkane/akinly-builders",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.akinly%2Fbuilders/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://akinly.ai/api/mcp/builders"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://akinly.ai/api/mcp/builders",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.akinly/builders",
+    "scrapedAt": "2026-12-01T05:17:27.133Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "2cc88db123a6445b53cb",
+    "name": "ai.sendinel/mcp-server",
+    "title": "Sendinel",
+    "description": "AI-controlled email ops for campaigns, contacts, segments, analytics, and sending.",
+    "version": "1.0.402",
+    "publisher": "ai.sendinel",
+    "categories": [
+      "Git/DevTools",
+      "Communication"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:56:13.99297Z",
+    "updatedAt": "2026-12-01T02:56:13.99297Z",
+    "websiteUrl": "https://sendinel.ai/developer",
+    "repositoryUrl": "https://github.com/kmdesle/sendinel-ai",
+    "repositorySource": "github",
+    "repositorySubfolder": "packages/mcp-server",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.sendinel%2Fmcp-server/versions/1.0.402",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://sendinel.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://sendinel.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.sendinel/mcp-server",
+    "scrapedAt": "2026-12-01T05:17:27.133Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "688c26c09df25e05ee2b",
+    "name": "ai.vectord/vectord",
+    "title": "Vectord",
+    "description": "The AI Knowledge Layer for assistants, agents and agentic applications",
+    "version": "1.0.0",
+    "publisher": "ai.vectord",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:49:34.258852Z",
+    "updatedAt": "2026-12-01T02:49:34.258852Z",
+    "websiteUrl": "https://vectord.ai",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.vectord%2Fvectord/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://vectord.ai/api/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://vectord.ai/api/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.vectord/vectord",
+    "scrapedAt": "2026-12-01T05:17:27.133Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "e2222d756a3456b4adfa",
+    "name": "app.gathergate/gathergate",
+    "title": "GatherGate",
+    "description": "Self-hosted client document checklist, validator, and auto-chaser with metadata-only MCP tools.",
+    "version": "1.2.0",
+    "publisher": "app.gathergate",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:44:55.18689Z",
+    "updatedAt": "2026-12-01T02:44:55.18689Z",
+    "websiteUrl": "https://gathergate.app",
+    "repositoryUrl": "https://github.com/FAAS19/gathergate",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.gathergate%2Fgathergate/versions/1.2.0",
+    "isRemote": true,
+    "isPackage": true,
+    "transports": [
+      "streamable-http",
+      "stdio"
+    ],
+    "remoteUrls": [
+      "https://{host}/mcp"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "gathergate",
+        "version": "1.2.0",
+        "transportType": "stdio",
+        "runtimeHint": "npx",
+        "registryBaseUrl": "https://registry.npmjs.org"
+      }
+    ],
+    "installHint": "streamable-http: https://{host}/mcp | npx -y gathergate",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.gathergate/gathergate",
+    "scrapedAt": "2026-12-01T05:17:27.134Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "642e5e8cd5858f8981ab",
+    "name": "ai.applyguy/apply-guy",
+    "title": "Apply Guy: AI Job Search & 1-Click Apply",
+    "description": "Search millions of jobs and apply in one click. Submits real job applications with your résumé.",
+    "version": "1.0.1",
+    "publisher": "ai.applyguy",
+    "categories": [
+      "Search/Web",
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:44:39.735192Z",
+    "updatedAt": "2026-12-01T02:44:39.735192Z",
+    "websiteUrl": "https://applyguy.ai/developers/mcp",
+    "repositoryUrl": "https://github.com/ApplyGuy/agent-integrations",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.applyguy%2Fapply-guy/versions/1.0.1",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://api.applyguy.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://api.applyguy.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.applyguy/apply-guy",
+    "scrapedAt": "2026-12-01T05:17:27.134Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "42136add70cb81aae6f7",
+    "name": "app.datatoll/commercial-intel",
+    "title": "DataToll Commercial Intelligence · Ads, Jobs, Shopify & YouTube",
+    "description": "Validated Google Ads, ATS jobs, Shopify & YouTube transcripts. Free preview + x402 batches.",
+    "version": "0.3.4",
+    "publisher": "app.datatoll",
+    "categories": [
+      "Search/Web",
+      "Git/DevTools",
+      "Payments/Commerce"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:42:11.062405Z",
+    "updatedAt": "2026-12-01T02:42:11.062405Z",
+    "websiteUrl": "https://datatoll.app/",
+    "repositoryUrl": "https://github.com/ByKite/datatoll-mcp",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.datatoll%2Fcommercial-intel/versions/0.3.4",
+    "isRemote": true,
+    "isPackage": true,
+    "transports": [
+      "streamable-http",
+      "stdio"
+    ],
+    "remoteUrls": [
+      "https://datatoll.app/mcp"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "datatoll-mcp",
+        "version": "0.3.3",
+        "transportType": "stdio",
+        "runtimeHint": "npx",
+        "registryBaseUrl": "https://registry.npmjs.org"
+      }
+    ],
+    "installHint": "streamable-http: https://datatoll.app/mcp | npx -y datatoll-mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.datatoll/commercial-intel",
+    "scrapedAt": "2026-12-01T05:17:27.135Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "89f74c8a2721ebbe5f89",
+    "name": "app.hollyw/hollyw",
+    "title": "hollyw",
+    "description": "AI video and image generation API: Seedance, MiniMax, Wan, Nano Banana and more, pay as you go.",
+    "version": "1.0.0",
+    "publisher": "app.hollyw",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:40:46.547643Z",
+    "updatedAt": "2026-12-01T02:40:46.547643Z",
+    "websiteUrl": "https://hollyw.app/developers",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.hollyw%2Fhollyw/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://api.hollyw.app/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://api.hollyw.app/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.hollyw/hollyw",
+    "scrapedAt": "2026-12-01T05:17:27.135Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "5f91be67396aa54b9d5d",
+    "name": "ai.liquidinference/liquid",
+    "title": "Architect Inference",
+    "description": "Auction exchange for LLM inference: browse models and prices, preview and buy answers.",
+    "version": "4.20.0",
+    "publisher": "ai.liquidinference",
+    "categories": [
+      "AI/LLM"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:31:04.935871Z",
+    "updatedAt": "2026-12-01T02:31:04.935871Z",
+    "websiteUrl": "https://liquidinference.ai",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.liquidinference%2Fliquid/versions/4.20.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://router.inference.ai.exchange/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://router.inference.ai.exchange/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.liquidinference/liquid",
+    "scrapedAt": "2026-12-01T05:17:27.136Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "00dc86ca314708b67739",
+    "name": "ai.moceanapi/mcp",
+    "title": "MoceanAPI MCP",
+    "description": "Integrate MoceanAPI messaging, OTP, WhatsApp and voice services with AI assistants.",
+    "version": "1.0.0",
+    "publisher": "ai.moceanapi",
+    "categories": [
+      "Communication"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T02:09:47.730523Z",
+    "updatedAt": "2026-12-01T02:09:47.730523Z",
+    "websiteUrl": "",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.moceanapi%2Fmcp/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://mcp.moceanapi.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://mcp.moceanapi.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.moceanapi/mcp",
+    "scrapedAt": "2026-12-01T05:17:27.136Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "94d0b766670e4a1cb5c1",
+    "name": "ai.truedy/truedy",
+    "title": "Truedy",
+    "description": "Manage Truedy AI voice agents, calls, contacts, campaigns, phone numbers, knowledge and bookings.",
+    "version": "1.0.0",
+    "publisher": "ai.truedy",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T01:54:18.119281Z",
+    "updatedAt": "2026-12-01T01:54:18.119281Z",
+    "websiteUrl": "https://truedy.ai",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.truedy%2Ftruedy/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://mcp.truedy.ai/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://mcp.truedy.ai/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.truedy/truedy",
+    "scrapedAt": "2026-12-01T05:17:27.136Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "04cb7b569d2aaf86e0df",
+    "name": "app.eezly/nana",
+    "title": "Nana",
+    "description": "Real shelf prices, deals and grocery carts at major chains in the US, Canada, the UK and France.",
+    "version": "3.0.1",
+    "publisher": "app.eezly",
+    "categories": [],
+    "status": "active",
+    "publishedAt": "2026-12-01T01:20:10.572159Z",
+    "updatedAt": "2026-12-01T01:20:10.572159Z",
+    "websiteUrl": "https://eezly.com/grocery-mcp",
+    "repositoryUrl": "",
+    "repositorySource": "",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/app.eezly%2Fnana/versions/3.0.1",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://api.eezly.app/mcp"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://api.eezly.app/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:app.eezly/nana",
+    "scrapedAt": "2026-12-01T05:17:27.137Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "7f8355ea3e58e9057df0",
+    "name": "ai.robosystems/xbrlkit",
+    "title": "xbrlkit",
+    "description": "Read SEC EDGAR and XBRL filings with an AI: 18 tools over the filing itself. Local, free, no account",
+    "version": "0.26.4",
+    "publisher": "ai.robosystems",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T01:13:42.00489Z",
+    "updatedAt": "2026-12-01T01:13:42.00489Z",
+    "websiteUrl": "https://github.com/RoboFinSystems/xbrlkit#readme",
+    "repositoryUrl": "https://github.com/RoboFinSystems/xbrlkit",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.robosystems%2Fxbrlkit/versions/0.26.4",
+    "isRemote": false,
+    "isPackage": true,
+    "transports": [
+      "stdio"
+    ],
+    "remoteUrls": [],
+    "packages": [
+      {
+        "registryType": "pypi",
+        "identifier": "xbrlkit",
+        "version": "0.26.4",
+        "transportType": "stdio",
+        "runtimeHint": "uvx",
+        "registryBaseUrl": "https://pypi.org"
+      }
+    ],
+    "installHint": "uvx xbrlkit",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.robosystems/xbrlkit",
+    "scrapedAt": "2026-12-01T05:17:27.137Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "59a771834979a1ecdc15",
+    "name": "ai.withone/mcp",
+    "title": "One",
+    "description": "Find, document and execute authenticated API calls across 1000+ apps via one MCP server",
+    "version": "2.6.0",
+    "publisher": "ai.withone",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T01:13:16.551845Z",
+    "updatedAt": "2026-12-01T01:13:16.551845Z",
+    "websiteUrl": "https://withone.ai",
+    "repositoryUrl": "https://github.com/withoneai/mcp",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.withone%2Fmcp/versions/2.6.0",
+    "isRemote": true,
+    "isPackage": true,
+    "transports": [
+      "streamable-http",
+      "stdio"
+    ],
+    "remoteUrls": [
+      "https://mcp.withone.ai/mcp"
+    ],
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "@withone/mcp",
+        "version": "2.6.0",
+        "transportType": "stdio",
+        "runtimeHint": "npx",
+        "registryBaseUrl": "https://registry.npmjs.org"
+      }
+    ],
+    "installHint": "streamable-http: https://mcp.withone.ai/mcp | npx -y @withone/mcp",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.withone/mcp",
+    "scrapedAt": "2026-12-01T05:17:27.137Z",
+    "actorVersion": "1.1"
+  },
+  {
+    "recordId": "4e2c33e1e8f7040afebc",
+    "name": "ai.robosystems/roboledger",
+    "title": "RoboLedger",
+    "description": "General ledger built on RoboSystems: close, consolidation, schedules, bank feeds, reconciliations",
+    "version": "1.0.0",
+    "publisher": "ai.robosystems",
+    "categories": [
+      "Git/DevTools"
+    ],
+    "status": "active",
+    "publishedAt": "2026-12-01T01:10:08.129784Z",
+    "updatedAt": "2026-12-01T01:10:08.129784Z",
+    "websiteUrl": "https://roboledger.ai",
+    "repositoryUrl": "https://github.com/RoboFinSystems/robosystems",
+    "repositorySource": "github",
+    "repositorySubfolder": "",
+    "registryUrl": "https://registry.modelcontextprotocol.io/v0/servers/ai.robosystems%2Froboledger/versions/1.0.0",
+    "isRemote": true,
+    "isPackage": false,
+    "transports": [
+      "streamable-http"
+    ],
+    "remoteUrls": [
+      "https://api.robosystems.ai/v1/mcp/roboledger"
+    ],
+    "packages": [],
+    "installHint": "streamable-http: https://api.robosystems.ai/v1/mcp/roboledger",
+    "firstSeenAt": "2026-12-01T05:17:21.935Z",
+    "isNew": true,
+    "isUpdated": false,
+    "source": "official-registry",
+    "serverKey": "official-registry:ai.robosystems/roboledger",
+    "scrapedAt": "2026-12-01T05:17:27.138Z",
+    "actorVersion": "1.1"
+  }
+]

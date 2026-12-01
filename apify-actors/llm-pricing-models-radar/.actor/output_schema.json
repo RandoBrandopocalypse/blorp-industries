@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "LLM Pricing & Models Radar output",
+  "properties": {
+    "models": {
+      "type": "string",
+      "title": "LLM models",
+      "description": "One item per matching model, with clean USD-per-1M-token prices, provider, context length, and capabilities.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, filters, sort, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

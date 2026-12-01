@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "DeFiLlama Protocol Radar output",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Protocols and/or yield pools",
+      "description": "One item per protocol or yield pool, with name, category, chains, TVL in USD, 1-day and 7-day change, APY (yields), and source URL.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Fetch counts, filters, and timeout status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}
