@@ -5,7 +5,7 @@
   "type": "module",
   "main": "src/main.js",
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "start": "node src/main.js",
@@ -16,5 +16,9 @@
     "apify": "^3.8.0"
   },
   "license": "UNLICENSED",
-  "private": true
+  "private": true,
+  "overrides": {
+    "basic-ftp": "^6.2.6",
+    "minimatch": "^11.0.10"
+  }
 }

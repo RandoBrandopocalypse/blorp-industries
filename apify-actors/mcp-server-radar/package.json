@@ -1,11 +1,11 @@
 {
   "name": "mcp-server-radar",
   "version": "1.2.0",
-  "description": "New and matching MCP servers from the official Model Context Protocol registry. Search, filter, and alert \u2014 no API key.",
+  "description": "New and matching MCP servers from the official Model Context Protocol registry. Search, filter, and alert — no API key.",
   "type": "module",
   "main": "src/main.js",
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "start": "node src/main.js",
@@ -17,5 +17,9 @@
     "apify": "^3.8.0"
   },
   "license": "UNLICENSED",
-  "private": true
+  "private": true,
+  "overrides": {
+    "basic-ftp": "^6.2.6",
+    "minimatch": "^11.0.10"
+  }
 }

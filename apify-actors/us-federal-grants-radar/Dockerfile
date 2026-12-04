@@ -1,5 +1,5 @@
-# Apify base image with Node.js 20
-FROM apify/actor-node:20
+# Apify base image with Node.js 24
+FROM apify/actor-node:24
 
 COPY package*.json ./
 RUN npm --quiet set progress=false \
