@@ -16,7 +16,7 @@
   "dependencies": {
     "apify": "^3.8.0"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "overrides": {
     "basic-ftp": "^6.2.6",
