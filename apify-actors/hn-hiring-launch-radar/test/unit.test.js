@@ -21,7 +21,7 @@ const t = (name, fn) => {
     console.log('ok -', name);
 };
 
-const hiringHtml = 'Simple Analytics | DevOps Engineer | REMOTE (worldwide, any timezone) | Full-time, 32h | €5,000&#x2F;month | <a href="https:&#x2F;&#x2F;www.simpleanalytics.com&#x2F;jobs&#x2F;devops" rel="nofollow">https:&#x2F;&#x2F;www.simpleanalytics.com&#x2F;jobs&#x2F;devops</a><p>Hi HN, I&#x27;m Adriaan. Email us at careers@simpleanalytics.com';
+const hiringHtml = 'Simple Analytics | DevOps Engineer | REMOTE (worldwide, any timezone) | Full-time, 32h | €5,000&#x2F;month | <a href="https:&#x2F;&#x2F;www.simpleanalytics.com&#x2F;jobs&#x2F;devops" rel="nofollow">https:&#x2F;&#x2F;www.simpleanalytics.com&#x2F;jobs&#x2F;devops</a><p>Hi HN, I&#x27;m Adriaan. Email us at careers@example.org';
 
 // ---- decode / html ----
 t('decodeEntities handles numeric slash and quotes used by HN', () => {
@@ -38,7 +38,7 @@ t('htmlToPlainAndUrls unescapes hrefs and strips tags', () => {
     assert.deepEqual(urls, ['https://www.simpleanalytics.com/jobs/devops']);
 });
 t('extractEmails keeps public addresses and drops junk', () => {
-    assert.deepEqual(extractEmails('Write to careers@neo.co or martin@mydatavalue.com'), ['careers@neo.co', 'martin@mydatavalue.com']);
+    assert.deepEqual(extractEmails('Write to jobs@example.org or contact@example.net'), ['jobs@example.org', 'contact@example.net']);
     assert.deepEqual(extractEmails('noreply@example.com and logo@2x.png'), []);
 });
 t('extractDomain and hnItemUrl', () => {
@@ -90,7 +90,7 @@ t('parseJobComment structures a real encoded HN hiring comment', () => {
     assert.equal(rec.workStyle, 'remote');
     assert.ok(rec.locations.some((l) => /worldwide/i.test(l)));
     assert.equal(rec.applyUrl, 'https://www.simpleanalytics.com/jobs/devops');
-    assert.deepEqual(rec.contactEmails, ['careers@simpleanalytics.com']);
+    assert.deepEqual(rec.contactEmails, ['careers@example.org']);
     assert.equal(rec.author, 'AdriaanvRossum');
     assert.equal(rec.hnUrl, 'https://news.ycombinator.com/item?id=50338732');
     assert.equal(rec.threadId, '50338728');
@@ -174,7 +174,7 @@ t('normalizeShowHn extracts domain, HN URL, and points', () => {
         points: 12,
         title: 'Show HN: Real-time lights and shadows in CSS 3D',
         url: 'https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html',
-        story_text: 'A CSS 3D demo. Contact me at hello@k-adam.dev if you want the source.',
+        story_text: 'A CSS 3D demo. Contact me at hello@example.net if you want the source.',
     });
     assert.equal(rec.type, 'show_hn');
     assert.equal(rec.points, 12);
@@ -182,7 +182,7 @@ t('normalizeShowHn extracts domain, HN URL, and points', () => {
     assert.equal(rec.domain, 'k-adam.github.io');
     assert.equal(rec.productUrl, 'https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html');
     assert.equal(rec.hnUrl, 'https://news.ycombinator.com/item?id=50657424');
-    assert.deepEqual(rec.contactEmails, ['hello@k-adam.dev']);
+    assert.deepEqual(rec.contactEmails, ['hello@example.net']);
     assert.equal(rec.createdAt, '2026-11-26T17:26:45Z');
 });
 t('normalizeShowMany drops missing ids and duplicates', () => {
