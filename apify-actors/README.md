@@ -4,7 +4,7 @@ Fifteen public-data "radar" Actors. Each one pulls a fresh list from an official
 
 **Current snapshot:** the 30 Nov 2026 upgrade (AI Jobs Radar **2.2**; MCP Server Radar **1.2**; the other 13 Actors **1.1**). Shared changes include polite rate limits, a run-time cap, input limits, email/phone redaction, stable `recordId`s, and (on most Actors) incremental `onlyNewItems` mode.
 
-**Store status:** Actors #1–#5 are live on the Apify Store (unmonetized). Actors #6–#15 are still private and are **relaunching soon**; those links are the intended Store URLs and may not resolve yet.
+**Store status (as of the 30 Nov 2026 snapshot):** Actors #1–#5 were live on the Apify Store (unmonetized). Actors #6–#15 were private and relaunching; their links are the intended Store URLs and may not resolve.
 
 See [SYNC.md](SYNC.md) for the re-copy record.
 

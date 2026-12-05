@@ -1,5 +1,5 @@
-# Internal handoff — do not push this file
-HANDOFF-STACK-KEEPER.md
+# Local handoff notes
+HANDOFF*.md
 
 # Secrets and local env
 .env
