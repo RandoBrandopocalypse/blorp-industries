@@ -13,7 +13,7 @@ I'm not a traditional software engineer. The samples and tools in this repo were
 - **[Upwork samples](upwork-samples/)** — portfolio writing for a fictional shop, Northline Goods.
   - A [shared core rulebook, two bot specs, and a short case study](upwork-samples/01-operating-rules/)
   - A [high-risk action SOP](upwork-samples/02-high-risk-action-sop/) (when an agent may act, must hold, or must refuse)
-- **[Apify Actors](apify-actors/)** — fifteen "radar" tools that pull fresh public data (jobs, grants, filings, model prices, and similar feeds) into structured lists. Source for each Actor is in its own folder. As of the 30 Nov 2026 snapshot, the first five Store listings were live (unmonetized) and the rest were relaunching; check each Actor's page for its current state.
+- **[Apify Actors](apify-actors/)** — fifteen "radar" tools that pull fresh public data (jobs, grants, filings, model prices, and similar feeds) into structured lists. Source for each Actor is in its own folder. As of Dec 5, 2026, nine of the fifteen have public Store pages; the other six are source only.
 
 ## How to read this
 
@@ -24,5 +24,3 @@ The Actors talk to official public APIs, and each one has offline unit tests tha
 This repo is a portfolio, not a catalog of results. There are no earnings claims.
 
 License: MIT (see [LICENSE](LICENSE)).
-
-Named after the noise I made ("Bleep BLORP").
