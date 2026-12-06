@@ -195,6 +195,10 @@ Actor.init = async function hardenedInit(...args) {
     timer = setTimeout(async () => {
         stats.stoppedAtTimeLimit = true;
         log.warning(`Run reached maxRunSeconds=${settings.maxRunSeconds}; saving what was collected and stopping.`);
+        // Actors that buffer results can register globalThis.__radarFlush to write partial results first.
+        if (typeof globalThis.__radarFlush === 'function') {
+            try { await globalThis.__radarFlush(); } catch (err) { log.warning(`Partial flush failed: ${err?.message || err}`); }
+        }
         await finalize();
         await origExit({ statusMessage: `Stopped at the ${settings.maxRunSeconds}s time limit with ${stats.itemsWritten} items.` });
     }, settings.maxRunSeconds * 1000);
