@@ -6,6 +6,15 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  shared-hardening:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Every Actor's src/hardening.js matches apify-actors/_shared/hardening.js
+        run: node apify-actors/_shared/sync-hardening.mjs --check
   discover:
     runs-on: ubuntu-latest
     outputs:

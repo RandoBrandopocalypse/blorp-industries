@@ -2,6 +2,10 @@
 
 Each folder under `apify-actors/` is a source snapshot of one of the 15 Apify Actors. After an Actor upgrade, its folder is re-copied from the Actor's working directory and replaces the previous snapshot.
 
+## Shared hardening layer
+
+`src/hardening.js` is the same file in every Actor. The one copy to edit is `_shared/hardening.js`. After editing it, run `node apify-actors/_shared/sync-hardening.mjs` to copy it into each Actor. CI runs the same script with `--check` and fails if any Actor's copy differs. Actors that buffer results can set `globalThis.__radarFlush` (AI Jobs Radar does); in the other Actors that hook does nothing.
+
 ## Snapshot rules
 
 Left out of every snapshot:
