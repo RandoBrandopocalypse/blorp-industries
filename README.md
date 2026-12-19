@@ -23,4 +23,4 @@ The Actors talk to official public APIs, and each one has offline unit tests tha
 
 This repo is a portfolio, not a catalog of results. There are no earnings claims.
 
-License: MIT (see [LICENSE](LICENSE)).
+License: MIT (see [LICENSE](LICENSE)). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md). Security reports: [SECURITY.md](SECURITY.md).
